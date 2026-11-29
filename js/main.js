@@ -184,7 +184,6 @@
       return '<li class="step reveal"><span class="step-n" aria-hidden="true">' + String(i + 1).padStart(2, "0") + "</span>" +
         "<h3>" + esc(s.name) + "</h3><p>" + esc(s.text) + "</p></li>";
     }).join("");
-    var tools = D.tools.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
     return '<section class="process" id="proceso" aria-labelledby="process-title">' +
       '<div class="wrap">' +
         '<div class="process-head reveal">' +
@@ -193,7 +192,29 @@
           "<p>Así trabajo cada pieza. Uso herramientas de IA en la animación, las imágenes y la voz; mi trabajo está en el guion, las decisiones visuales, el montaje y la revisión.</p>" +
         "</div>" +
         '<ol class="steps">' + steps + "</ol>" +
-        '<div class="tools reveal"><h3>Herramientas</h3><ul class="chips">' + tools + "</ul></div>" +
+      "</div>" +
+    "</section>";
+  }
+
+  function renderTools() {
+    var groups = D.tools.map(function (g) {
+      var items = g.items.map(function (t) {
+        var logos = t.logos.map(function (l) {
+          return '<img src="assets/tools/' + esc(l) + '.svg" alt="" width="40" height="40" loading="lazy">';
+        }).join("");
+        return '<li class="tool"><span class="tool-logos' + (t.logos.length > 1 ? " multi" : "") + '" aria-hidden="true">' + logos + "</span>" +
+          '<span class="tool-text"><span class="tool-name">' + esc(t.name) + '</span><span class="tool-use">' + esc(t.use) + "</span></span></li>";
+      }).join("");
+      return '<div class="tool-group reveal"><h3>' + esc(g.group) + '</h3><ul class="tool-grid">' + items + "</ul></div>";
+    }).join("");
+    return '<section class="tools-section" id="herramientas" aria-labelledby="tools-title">' +
+      '<div class="wrap">' +
+        '<div class="process-head reveal">' +
+          '<p class="eyebrow">Herramientas</p>' +
+          '<h2 id="tools-title">Las apps con las que trabajo</h2>' +
+          "<p>Combino herramientas de inteligencia artificial, edición y publicación para llevar cada idea del guion al video final.</p>" +
+        "</div>" +
+        groups +
       "</div>" +
     "</section>";
   }
@@ -226,7 +247,7 @@
   }
 
   /* ---------- montaje ---------- */
-  main.innerHTML = renderHero() + D.projects.map(renderProject).join("") + renderAds() + renderAbout() + renderProcess() + renderContact();
+  main.innerHTML = renderHero() + D.projects.map(renderProject).join("") + renderAds() + renderAbout() + renderProcess() + renderTools() + renderContact();
   renderNav();
 
   /* ---------- comportamiento ---------- */

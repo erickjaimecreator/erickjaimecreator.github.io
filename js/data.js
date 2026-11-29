@@ -178,13 +178,47 @@ window.PORTFOLIO = {
     { name: "Revisión final", text: "Escucho el audio completo, compruebo textos y detalles, y exporto la versión final." }
   ],
 
-  tools: ["ChatGPT", "Claude", "Codex", "Claude Code", "Google Antigravity", "Canva", "CapCut"],
+  /* Herramientas: logos oficiales en assets/tools/ (Simple Icons y LobeHub Icons). */
+  tools: [
+    {
+      group: "Inteligencia artificial",
+      items: [
+        { name: "Claude", use: "Guiones, investigación y automatización con Claude Code.", logos: ["claude"] },
+        { name: "ChatGPT", use: "Ideas, textos y apoyo creativo.", logos: ["openai"] },
+        { name: "Codex", use: "Automatización de la producción de videos.", logos: ["codex"] },
+        { name: "Google Gemini", use: "Investigación y apoyo creativo.", logos: ["gemini"] },
+        { name: "Google Antigravity", use: "Desarrollo asistido por IA.", logos: ["antigravity"] },
+        { name: "ElevenLabs", use: "Voces generadas con IA.", logos: ["elevenlabs"] }
+      ]
+    },
+    {
+      group: "Edición y producción",
+      items: [
+        { name: "CapCut", use: "Edición y montaje de videos.", logos: ["capcut"] },
+        { name: "Canva", use: "Diseño de imágenes y piezas gráficas.", logos: ["canva"] },
+        { name: "FFmpeg", use: "Render, cortes y exportación de video.", logos: ["ffmpeg"] },
+        { name: "Python", use: "Scripts que automatizan cada paso.", logos: ["python"] },
+        { name: "Microsoft Office", use: "Planificación en Excel, Word y PowerPoint.", logos: ["microsoftexcel", "microsoftword", "microsoftpowerpoint"] }
+      ]
+    },
+    {
+      group: "Publicación y comunidad",
+      items: [
+        { name: "YouTube", use: "Publicación de Shorts.", logos: ["youtube"] },
+        { name: "TikTok", use: "Publicación de videos cortos.", logos: ["tiktok"] },
+        { name: "Facebook", use: "Publicación de Reels.", logos: ["facebook"] },
+        { name: "GitHub", use: "Publicación de este portafolio.", logos: ["github"] },
+        { name: "Discord", use: "Comunidad y comunicación.", logos: ["discord"] }
+      ]
+    }
+  ],
 
   nav: [
     { label: "Proyectos", href: "#proyectos" },
     { label: "Publicidad", href: "#publicidad" },
     { label: "Sobre mí", href: "#sobre-mi" },
     { label: "Proceso", href: "#proceso" },
+    { label: "Herramientas", href: "#herramientas" },
     { label: "Contacto", href: "#contacto" }
   ]
 };
