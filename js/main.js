@@ -101,7 +101,7 @@
     var hid = pr.id + "-title";
     return '<section class="project theme-' + pr.theme + '" id="' + pr.id + '" aria-labelledby="' + hid + '">' +
       DECOR[pr.theme] +
-      '<div class="wrap project-grid">' +
+      '<div class="wrap project-grid' + (pr.videos.length ? "" : " no-clips") + '">' +
         '<header class="p-head reveal">' +
           '<div class="p-logo-wrap"><img class="p-logo p-logo-' + pr.theme + '" src="' + esc(pr.logo) + '" alt="' + esc(pr.logoAlt) + '" width="512" height="512" loading="lazy"></div>' +
           '<div class="p-titles">' +
@@ -114,7 +114,7 @@
           "<h3>De qué trata</h3><p>" + esc(pr.about) + "</p>" +
           "<h3>Para quién</h3><p>" + esc(pr.audience) + "</p>" +
         "</div>" +
-        '<div class="p-clips">' + pr.videos.map(function (v) { return clip(v, "h3"); }).join("") + "</div>" +
+        (pr.videos.length ? '<div class="p-clips">' + pr.videos.map(function (v) { return clip(v, "h3"); }).join("") + "</div>" : "") +
         '<div class="p-role card reveal">' +
           "<h3>Mi participación</h3><ul>" + pr.role.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul>" +
         "</div>" +

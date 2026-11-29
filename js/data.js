@@ -74,14 +74,14 @@ window.PORTFOLIO = {
       name: "MangaVerse",
       logo: "assets/logos/mangaverse.webp",
       logoAlt: "Logotipo de MangaVerse",
-      kicker: "Manga narrado · Español latino",
-      tagline: "Dragon Ball Super a color, narrado capítulo a capítulo.",
+      kicker: "Anime y manga · Español latino",
+      tagline: "Dragon Ball Super, teorías y explicaciones del mundo del anime.",
       about:
-        "Narraciones de manga en español latino. La serie avanza capítulo por capítulo por el manga de Dragon Ball Super a color, en formato vertical, con voz en off y subtítulos en español.",
+        "Shorts verticales en español latino sobre anime y manga: Dragon Ball Super a color narrado capítulo a capítulo, teorías, explicaciones y más contenido del mundo del anime, con voz en off y subtítulos en español.",
       audience:
-        "Seguidores hispanohablantes de manga y anime que consumen resúmenes verticales en YouTube Shorts, Facebook y TikTok.",
+        "Seguidores hispanohablantes de anime y manga que consumen videos cortos en YouTube Shorts, Facebook y TikTok.",
       role: [
-        "Selección de capítulos y orden de las viñetas.",
+        "Elección de temas, capítulos y viñetas.",
         "Guion de la narración en español latino.",
         "Narración con voz generada por IA.",
         "Montaje vertical y movimientos de cámara sobre las viñetas.",
@@ -95,25 +95,8 @@ window.PORTFOLIO = {
         facebook: "https://www.facebook.com/mangaverse1",
         tiktok: "https://www.tiktok.com/@thecatrockoff"
       },
-      videos: [
-        {
-          title: "Goku the Farmer vs. a God’s Premonition",
-          desc: "Capítulo 1 de Dragon Ball Super: Goku trabaja en el campo y quiere entrenar, mientras Beerus despierta de su largo sueño.",
-          src: "assets/video/mv-ch1.mp4",
-          poster: "assets/posters/mv-ch1.webp",
-          duration: "2:15",
-          lang: "en"
-        },
-        {
-          title: "Goku vs. Beerus: Super Saiyan 3 Isn’t Enough",
-          desc: "Capítulo 2: Beerus llega al planeta del Kaio del Norte y Goku lo enfrenta en Super Saiyajin 3.",
-          src: "assets/video/mv-ch2.mp4",
-          poster: "assets/posters/mv-ch2.webp",
-          duration: "2:08",
-          lang: "en"
-        }
-      ]
-    },
+      videos: []
+    }
   ],
 
   ads: {

@@ -313,6 +313,7 @@ section[id], article[id], nav[id] { scroll-margin-top: calc(var(--header-h) + 8p
 @media (max-width: 640px) { .theme-mv .clip:nth-child(2) { margin-top: 0; } }
 @media (min-width: 1000px) {
   .theme-mv .project-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); grid-template-areas: "clips head" "clips about" "clips role" "links links"; align-items: start; }
+  .theme-mv .project-grid.no-clips { grid-template-columns: 1fr 1fr; grid-template-areas: "head head" "about role" "links links"; align-items: stretch; }
 }
 
 /* =========================================================
