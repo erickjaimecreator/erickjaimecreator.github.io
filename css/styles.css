@@ -315,64 +315,6 @@ section[id], article[id], nav[id] { scroll-margin-top: calc(var(--header-h) + 8p
   .theme-mv .project-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); grid-template-areas: "clips head" "clips about" "clips role" "links links"; align-items: start; }
 }
 
-/* ---------- GEONVIX: órbitas, laboratorio nocturno ---------- */
-.theme-geo {
-  --bg: #07080a; --ink: #eef0f3; --muted: #aeb3bd; --accent: #ff7a4d; --on-accent: #120a06;
-  --line: #343944; --focus: #7cc4ff;
-}
-.theme-geo .p-head { flex-direction: column; text-align: center; }
-.theme-geo .p-logo-wrap { width: clamp(120px, 18vw, 176px); box-shadow: 0 0 0 10px rgba(199, 203, 211, .06), 0 0 0 22px rgba(199, 203, 211, .035); border-radius: 50%; }
-.theme-geo .p-kicker { color: #7cc4ff; }
-.theme-geo .p-head h2 { letter-spacing: .04em; }
-.theme-geo .p-tagline { max-width: 52ch; margin-inline: auto; }
-.theme-geo .card { background: rgba(14, 16, 20, .92); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(18px, 2.4vw, 26px); }
-.theme-geo .card h3 {
-  display: inline-block; font: 600 .74rem/1.2 var(--font-mono); letter-spacing: .14em; text-transform: uppercase;
-  color: #ffb08f; border: 1px solid rgba(255, 122, 77, .45); border-radius: 999px; padding: 5px 11px; margin-bottom: .9em;
-}
-.theme-geo .p-role li::before { border-radius: 50%; background: none; border: 2px solid var(--accent); }
-.theme-geo .clip-frame { border-radius: 18px; border: 1px solid #3a404c; }
-.theme-geo .p-links { justify-content: center; text-align: center; }
-.decor-geo .orbits { position: absolute; width: min(1100px, 140vw); left: 50%; top: 40px; transform: translateX(-50%); stroke: rgba(199, 203, 211, .16); stroke-width: 1.2; }
-.decor-geo .orbits .sat { fill: #ff7a4d; stroke: none; }
-.decor-geo .orbits .sat-b { fill: #7cc4ff; }
-.decor-geo .grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(199, 203, 211, .12) 1px, transparent 1.2px); background-size: 28px 28px; -webkit-mask-image: linear-gradient(transparent, #000 40%, transparent); mask-image: linear-gradient(transparent, #000 40%, transparent); }
-@media (prefers-reduced-motion: no-preference) {
-  .decor-geo .orbits { animation: orbit 160s linear infinite; transform-origin: 50% 50%; }
-  @keyframes orbit { from { transform: translateX(-50%) rotate(0deg); } to { transform: translateX(-50%) rotate(360deg); } }
-}
-.theme-geo .p-clips { max-width: 700px; width: 100%; margin-inline: auto; }
-@media (min-width: 760px) {
-  .theme-geo .project-grid { grid-template-columns: 1fr 1fr; grid-template-areas: "head head" "clips clips" "about role" "links links"; align-items: stretch; }
-}
-
-/* ---------- Hello Good Friend: calma, luz suave ---------- */
-.theme-hgf {
-  --bg: #0d1015; --ink: #ece8df; --muted: #aaa59b; --accent: #d6a84a; --on-accent: #15110a;
-  --line: rgba(214, 168, 74, .35); --focus: #f3d58c;
-  background: linear-gradient(180deg, #0d1015, #121620 55%, #0d1015);
-}
-.theme-hgf .project-grid { max-width: 980px; }
-.theme-hgf .p-head { flex-direction: column; text-align: center; }
-.theme-hgf .p-logo-wrap { width: clamp(110px, 15vw, 150px); box-shadow: 0 0 60px rgba(214, 168, 74, .18); border-radius: 50%; }
-.theme-hgf .p-kicker { color: var(--accent); }
-.theme-hgf .p-head h2 { font-weight: 500; letter-spacing: -.02em; }
-.theme-hgf .p-tagline { font-size: clamp(1.05rem, 1.8vw, 1.25rem); color: #d8d2c4; }
-.theme-hgf .p-about { text-align: center; max-width: 680px; margin-inline: auto; }
-.theme-hgf .p-about p { font-size: 1.06rem; line-height: 1.8; color: #d4cfc5; }
-.theme-hgf .card h3 { font: 600 .78rem/1.2 var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
-.theme-hgf .p-clips { max-width: 680px; width: 100%; margin-inline: auto; }
-.theme-hgf .clip-frame { border-radius: 12px; box-shadow: 0 30px 80px rgba(0, 0, 0, .55), 0 0 0 1px rgba(214, 168, 74, .25); }
-.theme-hgf .clip-cap { text-align: center; }
-.theme-hgf .p-role { border-top: 1px solid var(--line); padding-top: 28px; }
-.theme-hgf .p-role h3 { text-align: center; }
-.theme-hgf .p-role li::before { width: 6px; height: 6px; border-radius: 50%; top: .7em; }
-.theme-hgf .p-links { justify-content: center; text-align: center; }
-@media (min-width: 760px) { .theme-hgf .p-role ul { grid-template-columns: 1fr 1fr; column-gap: 40px; } }
-.decor-hgf .halo { position: absolute; left: 50%; top: -260px; width: 1100px; height: 700px; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(214, 168, 74, .16), rgba(214, 168, 74, .04) 55%, transparent); }
-.decor-hgf .horizon { position: absolute; left: 0; right: 0; top: 58%; height: 1px; background: linear-gradient(90deg, transparent, rgba(214, 168, 74, .3), transparent); }
-.decor-hgf .ray { position: absolute; left: 50%; top: 0; width: 1px; height: 220px; background: linear-gradient(rgba(214, 168, 74, .5), transparent); }
-
 /* =========================================================
    PUBLICIDAD CREATIVA
    ========================================================= */

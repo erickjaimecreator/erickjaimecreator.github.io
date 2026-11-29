@@ -60,8 +60,6 @@
   var DECOR = {
     fst: '<div class="decor decor-fst" aria-hidden="true"><span class="speed"></span><span class="tone tone-a"></span><span class="tone tone-b"></span></div>',
     mv: '<div class="decor decor-mv" aria-hidden="true"><span class="glow glow-a"></span><span class="glow glow-b"></span><span class="stars"></span><span class="slash"></span></div>',
-    geo: '<div class="decor decor-geo" aria-hidden="true"><svg class="orbits" viewBox="0 0 800 800" fill="none"><ellipse cx="400" cy="400" rx="380" ry="140" transform="rotate(-18 400 400)"/><ellipse cx="400" cy="400" rx="300" ry="300"/><ellipse cx="400" cy="400" rx="390" ry="90" transform="rotate(24 400 400)"/><circle class="sat" cx="760" cy="300" r="6"/><circle class="sat sat-b" cx="110" cy="520" r="4"/></svg><span class="grid"></span></div>',
-    hgf: '<div class="decor decor-hgf" aria-hidden="true"><span class="halo"></span><span class="horizon"></span><span class="ray"></span></div>'
   };
 
   /* ---------- secciones ---------- */
@@ -109,7 +107,7 @@
           '<div class="p-titles">' +
             '<p class="p-kicker">' + esc(pr.kicker) + "</p>" +
             '<h2 id="' + hid + '">' + esc(pr.name) + "</h2>" +
-            '<p class="p-tagline"' + (pr.theme === "mv" ? ' lang="en"' : "") + ">" + esc(pr.tagline) + "</p>" +
+            '<p class="p-tagline">' + esc(pr.tagline) + "</p>" +
           "</div>" +
         "</header>" +
         '<div class="p-about card reveal">' +
