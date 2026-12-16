@@ -526,6 +526,18 @@ window.PORTFOLIO = {
     }
   ],
 
+  /* Bloque "¿Qué quieres ver?" del inicio: cada tarjeta lleva a una sección.
+     img: miniatura (o logos: lista de logos de canales). */
+  choose: {
+    title: "¿Qué quieres ver?",
+    items: [
+      { href: "#publicidad", title: "Reels y anuncios publicitarios", desc: "Videos que venden tu producto o servicio.", img: "assets/img/elige-reels.webp", theme: "reels" },
+      { href: "#web", title: "Páginas web para negocios", desc: "Cartas QR, catálogos e invitaciones. Pruébalas.", img: "assets/img/elige-web.webp", theme: "web" },
+      { href: "#disenos", title: "Diseños y flyers", desc: "Piezas para redes y precios de lanzamiento.", img: "assets/disenos/flyer-servicios-ia-sm.webp", theme: "design" },
+      { href: "#proyectos", title: "Mis canales y contenido audiovisual", desc: "5 canales propios y más de 130 videos.", logos: ["assets/logos/fullshowtv.webp", "assets/logos/mangaverse.webp", "assets/logos/fandomiatv.webp"], theme: "channels" }
+    ]
+  },
+
   nav: [
     { label: "Proyectos", href: "#proyectos" },
     { label: "Diseños y webs", href: "#disenos" },

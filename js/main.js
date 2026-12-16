@@ -97,6 +97,19 @@
       '<span class="tile-text"><span class="tile-name">Publicidad creativa</span><span class="tile-kicker">Conceptos para marcas ficticias</span></span>' +
       '<span class="tile-arrow">' + ICONS.arrow + "</span></a>";
 
+    // "¿Qué quieres ver?": tarjetas que llevan directo a cada tipo de trabajo.
+    var choose = D.choose ? '<nav class="choose" aria-labelledby="choose-title">' +
+      '<h2 class="choose-title" id="choose-title">' + esc(D.choose.title) + "</h2>" +
+      '<ul class="choose-list">' + D.choose.items.map(function (c) {
+        var media = c.logos
+          ? '<span class="choose-logos">' + c.logos.map(function (l) { return '<img src="' + esc(l) + '" alt="" width="48" height="48">'; }).join("") + "</span>"
+          : '<img class="choose-img" src="' + esc(c.img) + '" alt="" width="72" height="96" decoding="async">';
+        return '<li><a class="choose-card choose-' + esc(c.theme) + '" href="' + esc(c.href) + '">' +
+          '<span class="choose-media">' + media + "</span>" +
+          '<span class="choose-text"><span class="choose-name">' + esc(c.title) + '</span><span class="choose-desc">' + esc(c.desc) + "</span></span>" +
+          '<span class="choose-arrow">' + ICONS.arrow + "</span></a></li>";
+      }).join("") + "</ul></nav>" : "";
+
     return '<section class="hero" id="inicio" aria-labelledby="hero-title">' +
       '<div class="wrap hero-inner">' +
         '<div class="hero-copy reveal">' +
@@ -104,14 +117,18 @@
           '<h1 id="hero-title">' + esc(p.name) + "</h1>" +
           '<p class="hero-title">' + esc(p.title) + "</p>" +
           '<p class="hero-sub">' + esc(p.subtitle) + "</p>" +
+          choose +
           '<p class="hero-intro">' + esc(p.intro) + "</p>" +
           (D.stats ? '<ul class="hero-stats">' + D.stats.map(function (s) {
             return '<li' + (s.wide ? ' class="stat-wide"' : "") + '><span class="stat-value">' + esc(s.value) + '</span><span class="stat-label">' + esc(s.label) + "</span></li>";
           }).join("") + "</ul>" : "") +
           '<div class="btn-row">' +
-            '<a class="btn btn-primary" href="#proyectos">Ver proyectos</a>' +
-            (D.designs ? '<a class="btn btn-outline" href="#disenos">Ver diseños y webs</a>' : "") +
-            '<a class="btn btn-outline" href="#contacto">Contactar</a>' +
+            (D.choose
+              ? waButton("Hola Erick, vi tu portafolio y quiero cotizar un trabajo.", "Escríbeme por WhatsApp", "", "btn-md") +
+                '<a class="btn btn-outline" href="#contacto">Más formas de contacto</a>'
+              : '<a class="btn btn-primary" href="#proyectos">Ver proyectos</a>' +
+                (D.designs ? '<a class="btn btn-outline" href="#disenos">Ver diseños y webs</a>' : "") +
+                '<a class="btn btn-outline" href="#contacto">Contactar</a>') +
           "</div>" +
         "</div>" +
         '<nav class="hero-tiles" id="proyectos" aria-label="Proyectos">' +
