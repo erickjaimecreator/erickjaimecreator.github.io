@@ -51,5 +51,5 @@ Todo está en `js/data.js`:
 - Sube la carpeta `web` completa a cualquier hosting estático (GitHub Pages, Netlify, Cloudflare Pages, etc.).
 - Peso total ≈ 135 MB, casi todo en videos. Los videos usan `preload="none"`: solo se descargan al pulsar reproducir.
   - GitHub Pages admite archivos de hasta 100 MB (todos están por debajo) y un sitio de hasta ~1 GB.
-- Cuando tengas dominio, cambia en `index.html` las etiquetas `og:image` y `twitter:image` por la URL completa (por ejemplo `https://tu-dominio/assets/img/og-image.jpg`); las redes sociales exigen URL absoluta para mostrar la vista previa.
+- Cuando tengas dominio, cambia en `index.html` las etiquetas `og:image` y `twitter:image` por la URL completa (por ejemplo `https://tu-dominio/assets/img/og-servicios.jpg`); las redes sociales exigen URL absoluta para mostrar la vista previa.
 - El servidor de prueba de Python no permite saltar a mitad de un video en todos los navegadores; los hostings reales sí.
