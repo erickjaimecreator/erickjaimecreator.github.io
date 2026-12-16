@@ -24,11 +24,12 @@ window.PORTFOLIO = {
     photoAlt: "Erick Jaime de pie en una calle en pendiente, con polo marrón, pantalón claro y lentes oscuros, brazos cruzados."
   },
 
-  /* Cifras del inicio (contadores públicos de YouTube, diciembre de 2026). */
+  /* Cifras del inicio (contadores de YouTube y YouTube Studio, diciembre de 2026). */
   stats: [
     { value: "5", label: "canales propios" },
     { value: "+130", label: "videos publicados en YouTube" },
-    { value: "9:16 y 16:9", label: "shorts y videos largos" }
+    { value: "9:16 y 16:9", label: "shorts y videos largos" },
+    { value: "241 mil", label: "vistas en 28 días (Full Show TV, según YouTube Studio, dic. 2026)", wide: true }
   ],
 
   projects: [
@@ -92,7 +93,7 @@ window.PORTFOLIO = {
         "Proyecto personal. Los personajes y las viñetas pertenecen a sus autores y editoriales; no son ilustraciones propias.",
       social: {
         youtube: "https://www.youtube.com/@DarkComicStories1001",
-        tiktok: "https://www.tiktok.com/@geonvix?lang=es"
+        tiktok: "https://www.tiktok.com/@geonvix?lang=es" // actualizar cuando cambie el usuario
       },
       videos: [
         {
@@ -135,7 +136,7 @@ window.PORTFOLIO = {
         "Proyecto personal. Los personajes y las viñetas pertenecen a sus autores y editoriales; no son ilustraciones propias.",
       social: {
         youtube: "https://www.youtube.com/@comicstoryshow1",
-        tiktok: "https://www.tiktok.com/@hellogoodfriend12"
+        tiktok: "https://www.tiktok.com/@hellogoodfriend12" // actualizar cuando cambie el usuario
       },
       videos: [
         {
@@ -216,7 +217,7 @@ window.PORTFOLIO = {
       social: {
         youtube: "https://www.youtube.com/@mangaverse16",
         facebook: "https://www.facebook.com/mangaverse1",
-        tiktok: "https://www.tiktok.com/@thecatrockoff"
+        tiktok: "https://www.tiktok.com/@thecatrockoff" // actualizar cuando cambie el usuario
       },
       videos: [
         {
@@ -285,6 +286,133 @@ window.PORTFOLIO = {
           poster: "assets/posters/renueva-hogar.webp",
           duration: "0:20"
         }
+      }
+    ]
+  },
+
+  /*
+    DISEÑOS (sección #disenos)
+    Para agregar una imagen:
+      1. Guarda el JPG o PNG en assets/disenos/ (nombre sin espacios).
+      2. Crea sus copias WebP con ffmpeg (ver README) o usa el mismo archivo en "thumb" y "full".
+      3. Añade un objeto en "items" de la categoría que corresponda.
+    Una categoría sin imágenes (items: []) NO se muestra en la web.
+  */
+  designs: {
+    intro:
+      "Flyers, piezas para redes e imágenes para negocios. Toca cualquier diseño para verlo en grande y escríbeme si quieres algo así para tu marca.",
+    disclaimer:
+      "Piezas hechas con inteligencia artificial y herramientas de edición. Los personajes que aparecen en mis canales pertenecen a sus autores.",
+    categories: [
+      {
+        id: "flyers",
+        name: "Flyers publicitarios",
+        items: [
+          {
+            title: "Contenido que hace destacar tu negocio",
+            desc: "Flyer de mis servicios con ejemplos de producto, reel de comida y menú del día.",
+            thumb: "assets/disenos/flyer-servicios-ia-sm.webp",
+            full: "assets/disenos/flyer-servicios-ia.webp",
+            original: "assets/disenos/flyer-servicios-ia.jpg",
+            width: 768, height: 960,
+            alt: "Flyer azul oscuro con el título «Contenido que hace destacar tu negocio»: un celular con una hamburguesa al centro, a los lados un sérum facial y un menú del día, y la lista de servicios: imágenes para productos, reels, contenido para redes, flyers, promociones y guiones.",
+            wa: "Hola Erick, vi tu flyer «Contenido que hace destacar tu negocio» y quiero algo así para mi negocio."
+          }
+        ]
+      },
+      {
+        id: "servicios",
+        name: "Piezas de servicios",
+        items: [
+          {
+            title: "Precios de lanzamiento",
+            desc: "Pieza informativa con tres paquetes de flyers y sus ahorros.",
+            thumb: "assets/disenos/precios-lanzamiento-sm.webp",
+            full: "assets/disenos/precios-lanzamiento.webp",
+            original: "assets/disenos/precios-lanzamiento.jpg",
+            width: 1080, height: 1350,
+            alt: "Pieza azul con el título «Precios de lanzamiento»: 1 flyer digital desde S/ 30, paquete de 5 flyers desde S/ 130 y paquete de 10 flyers desde S/ 240.",
+            wa: "Hola Erick, vi tu pieza de «Precios de lanzamiento» y quiero una tabla de precios así para mi negocio."
+          },
+          {
+            title: "¿Cómo trabajamos?",
+            desc: "Los seis pasos del servicio explicados en una sola imagen.",
+            thumb: "assets/disenos/como-trabajamos-sm.webp",
+            full: "assets/disenos/como-trabajamos.webp",
+            original: "assets/disenos/como-trabajamos.jpg",
+            width: 1080, height: 1350,
+            alt: "Pieza azul con el título «¿Cómo trabajamos?» y seis pasos numerados: me cuentas qué necesitas, me envías textos y fotos, acordamos diseño, precio y plazo, abonas el 50 %, revisas una vista previa y recibes el archivo final.",
+            wa: "Hola Erick, vi tu pieza «¿Cómo trabajamos?» y quiero explicar así el proceso de mi negocio."
+          },
+          {
+            title: "¿Qué incluye el flyer?",
+            desc: "Lista clara de lo que recibe el cliente, lista para publicar.",
+            thumb: "assets/disenos/que-incluye-flyer-sm.webp",
+            full: "assets/disenos/que-incluye-flyer.webp",
+            original: "assets/disenos/que-incluye-flyer.jpg",
+            width: 1080, height: 1350,
+            alt: "Pieza azul con el título «¿Qué incluye el flyer de S/ 30?» y cinco puntos marcados: diseño personalizado, formato cuadrado o vertical, logo y datos de contacto, una ronda de cambios menores y entrega digital en JPG o PNG.",
+            wa: "Hola Erick, vi tu pieza «¿Qué incluye el flyer?» y quiero una lista de beneficios así para mi negocio."
+          }
+        ]
+      },
+      /* Categorías ocultas hasta que tengan imágenes: */
+      { id: "productos", name: "Imágenes para productos", items: [] },
+      { id: "promociones", name: "Promociones y ofertas", items: [] },
+      { id: "redes", name: "Contenido para redes", items: [] }
+    ],
+    pricing: {
+      title: "Precios de lanzamiento",
+      subtitle: "Flyers publicitarios para tu negocio",
+      plans: [
+        { name: "1 flyer digital", detail: "Diseño personalizado", price: "S/ 30" },
+        { name: "Paquete de 5 flyers", detail: "Para un mismo negocio · S/ 26 c/u", price: "S/ 130", badge: "Ahorras S/ 20" },
+        { name: "Paquete de 10 flyers", detail: "Para un mismo negocio · S/ 24 c/u", price: "S/ 240", badge: "Mejor precio · Ahorras S/ 60", best: true }
+      ],
+      extra: "Reels, videos y diseños especiales: cotización según complejidad.",
+      delivery: "Entrega digital en JPG o PNG.",
+      wa: "Hola Erick, quiero cotizar flyers para mi negocio. ¿Me cuentas cómo empezamos?"
+    }
+  },
+
+  /*
+    PÁGINAS WEB Y AUTOMATIZACIÓN (sección #web)
+    Cada demo vive en su carpeta: demos/<nombre>/index.html
+  */
+  webDemos: {
+    intro:
+      "Páginas sencillas, pensadas primero para celular, que ayudan a un negocio a vender, recibir pedidos o automatizar tareas. Las creo con ayuda de Claude Code y Codex.",
+    note:
+      "Proyectos demo con datos de ejemplo: los negocios, nombres y precios que aparecen son ficticios.",
+    price: "Cotización según proyecto",
+    items: [
+      {
+        id: "carta-digital",
+        name: "Carta digital con QR",
+        type: "Restaurantes",
+        desc: "El cliente escanea el QR de la mesa, busca un plato y envía su pedido por WhatsApp.",
+        features: ["Código QR", "Buscador", "Pedir por WhatsApp"],
+        path: "demos/carta-digital/",
+        qr: "demos/carta-digital/qr.svg",
+        wa: "Hola Erick, vi tu demo de carta digital con QR y quiero una para mi restaurante."
+      },
+      {
+        id: "catalogo-tienda",
+        name: "Catálogo con carrito",
+        type: "Tiendas",
+        desc: "Catálogo por categorías con carrito: el pedido completo llega ordenado por WhatsApp.",
+        features: ["Categorías", "Carrito", "Pedido por WhatsApp"],
+        path: "demos/catalogo-tienda/",
+        wa: "Hola Erick, vi tu demo de catálogo con carrito y quiero uno para mi tienda."
+      },
+      {
+        id: "invitacion-digital",
+        name: "Invitación digital",
+        type: "Eventos",
+        desc: "Invitación con cuenta regresiva, lugar del evento y confirmación de asistencia.",
+        features: ["Cuenta regresiva", "Ubicación", "Confirmar asistencia"],
+        path: "demos/invitacion-digital/",
+        wa: "Hola Erick, vi tu demo de invitación digital y quiero una para mi evento."
       }
     ]
   },
@@ -362,9 +490,9 @@ window.PORTFOLIO = {
     {
       group: "Inteligencia artificial",
       items: [
-        { name: "Claude", use: "Guiones, investigación y automatización con Claude Code.", logos: ["claude"] },
+        { name: "Claude", use: "Guiones e investigación. Con Claude Code creo páginas web y automatizaciones.", logos: ["claude"] },
         { name: "ChatGPT", use: "Ideas, textos y apoyo creativo.", logos: ["openai"] },
-        { name: "Codex", use: "Automatización de la producción de videos.", logos: ["codex"] },
+        { name: "Codex", use: "Creación de páginas web y automatización de la producción de videos.", logos: ["codex"] },
         { name: "Google Gemini", use: "Investigación y apoyo creativo.", logos: ["gemini"] },
         { name: "Google Antigravity", use: "Desarrollo asistido por IA.", logos: ["antigravity"] },
         { name: "ElevenLabs", use: "Voces generadas con IA.", logos: ["elevenlabs"] }
@@ -400,6 +528,7 @@ window.PORTFOLIO = {
 
   nav: [
     { label: "Proyectos", href: "#proyectos" },
+    { label: "Diseños y webs", href: "#disenos" },
     { label: "Publicidad", href: "#publicidad" },
     { label: "Aporto", href: "#aporto" },
     { label: "Sobre mí", href: "#sobre-mi" },

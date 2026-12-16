@@ -23,8 +23,19 @@
     formats: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="12" height="9" rx="1.8" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.5" y="3.5" width="5" height="17" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
     brand: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 20 8v8l-8 4.5L4 16V8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.8" fill="currentColor"/></svg>',
     flow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11m0 0-3-3m3 3-3 3M20 17H9m0 0 3-3m-3 3 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-    arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    expand: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    open: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M18 14v4.5A1.5 1.5 0 0 1 16.5 20h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
   };
+  function waLink(msg) { return D.person.whatsappUrl + "?text=" + encodeURIComponent(msg); }
+  function waButton(msg, label, srExtra, cls) {
+    return '<a class="btn btn-wa ' + (cls || "btn-sm") + '" href="' + esc(waLink(msg)) + '" target="_blank" rel="noopener noreferrer">' +
+      ICONS.whatsapp + "<span>" + esc(label) + "</span>" +
+      '<span class="sr-only">' + (srExtra ? " " + esc(srExtra) : "") + " (WhatsApp, se abre en otra pestaña)</span></a>";
+  }
   var SOCIAL_LABEL = { youtube: "YouTube", facebook: "Facebook", tiktok: "TikTok" };
 
   function clip(v, headingLevel) {
@@ -95,10 +106,11 @@
           '<p class="hero-sub">' + esc(p.subtitle) + "</p>" +
           '<p class="hero-intro">' + esc(p.intro) + "</p>" +
           (D.stats ? '<ul class="hero-stats">' + D.stats.map(function (s) {
-            return '<li><span class="stat-value">' + esc(s.value) + '</span><span class="stat-label">' + esc(s.label) + "</span></li>";
+            return '<li' + (s.wide ? ' class="stat-wide"' : "") + '><span class="stat-value">' + esc(s.value) + '</span><span class="stat-label">' + esc(s.label) + "</span></li>";
           }).join("") + "</ul>" : "") +
           '<div class="btn-row">' +
             '<a class="btn btn-primary" href="#proyectos">Ver proyectos</a>' +
+            (D.designs ? '<a class="btn btn-outline" href="#disenos">Ver diseños y webs</a>' : "") +
             '<a class="btn btn-outline" href="#contacto">Contactar</a>' +
           "</div>" +
         "</div>" +
@@ -163,6 +175,99 @@
         '<h2 id="ads-title">Publicidad creativa</h2>' +
         '<p class="ads-intro">' + esc(A.intro) + "</p>" +
       "</div>" + items +
+    "</section>";
+  }
+
+  /* ---------- Diseños: galería con visor ---------- */
+  var gallery = []; // todas las piezas visibles, en orden, para el visor
+  function renderDesigns() {
+    var G = D.designs;
+    if (!G) return "";
+    var cats = G.categories.filter(function (c) { return c.items && c.items.length; });
+    var groups = cats.map(function (c) {
+      var cards = c.items.map(function (it) {
+        var i = gallery.push(it) - 1;
+        return '<li class="g-item reveal">' +
+          '<a class="g-thumb" href="' + esc(it.full) + '" data-g="' + i + '">' +
+            '<img src="' + esc(it.thumb) + '" alt="' + esc(it.alt) + '" width="540" height="' + Math.round(540 * it.height / it.width) + '" loading="lazy" decoding="async">' +
+            '<span class="g-zoom" aria-hidden="true">' + ICONS.expand + "</span>" +
+            '<span class="sr-only">Ver en grande: ' + esc(it.title) + "</span>" +
+          "</a>" +
+          '<div class="g-cap">' +
+            "<h4>" + esc(it.title) + "</h4>" +
+            "<p>" + esc(it.desc) + "</p>" +
+            waButton(it.wa, "Quiero algo así", "· " + it.title) +
+          "</div>" +
+        "</li>";
+      }).join("");
+      return '<div class="g-group"><h3 class="g-group-title">' + esc(c.name) + '</h3><ul class="g-grid">' + cards + "</ul></div>";
+    }).join("");
+
+    var P = G.pricing, pricing = "";
+    if (P) {
+      pricing = '<div class="pricing reveal" aria-labelledby="pricing-title">' +
+        '<div class="pricing-head"><h3 id="pricing-title">' + esc(P.title) + "</h3><p>" + esc(P.subtitle) + "</p></div>" +
+        '<ul class="plans">' + P.plans.map(function (pl) {
+          return '<li class="plan' + (pl.best ? " plan-best" : "") + '">' +
+            (pl.badge ? '<span class="plan-badge">' + esc(pl.badge) + "</span>" : "") +
+            '<span class="plan-name">' + esc(pl.name) + '</span><span class="plan-detail">' + esc(pl.detail) + "</span>" +
+            '<span class="plan-price"><small>desde</small> ' + esc(pl.price) + "</span></li>";
+        }).join("") + "</ul>" +
+        '<p class="pricing-extra">' + esc(P.extra) + " " + esc(P.delivery) + "</p>" +
+        waButton(P.wa, "Cotizar por WhatsApp", "", "btn-md") +
+      "</div>";
+    }
+
+    return '<section class="designs" id="disenos" aria-labelledby="designs-title">' +
+      '<div class="wrap">' +
+        '<div class="process-head reveal">' +
+          '<p class="eyebrow">Diseño gráfico con IA</p>' +
+          '<h2 id="designs-title">Diseños</h2>' +
+          "<p>" + esc(G.intro) + "</p>" +
+          '<p class="designs-flag">' + esc(G.disclaimer) + "</p>" +
+        "</div>" +
+        groups + pricing +
+      "</div>" +
+    "</section>";
+  }
+
+  /* ---------- Páginas web y automatización ---------- */
+  function renderWeb() {
+    var W = D.webDemos;
+    if (!W) return "";
+    var cards = W.items.map(function (d) {
+      var hid = "demo-" + d.id + "-title";
+      return '<li class="demo reveal">' +
+        '<div class="phone" aria-hidden="true">' +
+          '<span class="phone-notch"></span>' +
+          '<div class="phone-screen">' +
+            '<iframe src="' + esc(d.path) + '" title="" tabindex="-1" loading="lazy" width="390" height="844"></iframe>' +
+          "</div>" +
+        "</div>" +
+        '<div class="demo-copy">' +
+          '<p class="demo-type"><span class="demo-tag">Proyecto demo</span> ' + esc(d.type) + "</p>" +
+          '<h3 id="' + hid + '">' + esc(d.name) + "</h3>" +
+          "<p>" + esc(d.desc) + "</p>" +
+          '<ul class="demo-feats">' + d.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
+          (d.qr ? '<div class="demo-qr"><img src="' + esc(d.qr) + '" alt="Código QR que abre la demo de ' + esc(d.name) + '" width="96" height="96" loading="lazy"><span>Escanéalo con tu celular para abrir la carta.</span></div>' : "") +
+          '<p class="demo-price">' + esc(W.price) + "</p>" +
+          '<div class="demo-actions">' +
+            '<a class="btn btn-primary btn-sm" href="' + esc(d.path) + '" target="_blank" rel="noopener">' + ICONS.open + '<span>Abrir demo</span><span class="sr-only"> de ' + esc(d.name) + " (se abre en otra pestaña)</span></a>" +
+            waButton(d.wa, "Quiero una así", "· " + d.name) +
+          "</div>" +
+        "</div>" +
+      "</li>";
+    }).join("");
+    return '<section class="webdemos" id="web" aria-labelledby="web-title">' +
+      '<div class="wrap">' +
+        '<div class="process-head reveal">' +
+          '<p class="eyebrow">Páginas web y automatización</p>' +
+          '<h2 id="web-title">Webs que trabajan por tu negocio</h2>' +
+          "<p>" + esc(W.intro) + "</p>" +
+          '<p class="designs-flag">' + esc(W.note) + "</p>" +
+        "</div>" +
+        '<ul class="demo-grid">' + cards + "</ul>" +
+      "</div>" +
     "</section>";
   }
 
@@ -255,8 +360,8 @@
     return '<section class="contact" id="contacto" aria-labelledby="contact-title">' +
       '<div class="wrap contact-inner reveal">' +
         '<p class="eyebrow">Contacto</p>' +
-        '<h2 id="contact-title">¿Tienes un proyecto de video?</h2>' +
-        "<p>Escríbeme por WhatsApp o por correo. Estoy disponible para empleos y proyectos de creación de contenido, edición de video, manejo de redes sociales y presentación frente a cámara.</p>" +
+        '<h2 id="contact-title">¿Tienes un proyecto en mente?</h2>' +
+        "<p>Escríbeme por WhatsApp o por correo. Estoy disponible para empleos y proyectos de creación de contenido, edición de video, diseño de flyers y piezas para redes, páginas web para negocios, automatización con IA, manejo de redes sociales y presentación frente a cámara.</p>" +
         '<div class="contact-actions">' +
           '<a class="btn btn-primary btn-lg" href="' + esc(p.whatsappUrl) + '" target="_blank" rel="noopener noreferrer">' + ICONS.whatsapp + "<span>WhatsApp " + esc(p.whatsappLabel) + '</span><span class="sr-only"> (se abre en otra pestaña)</span></a>' +
           '<a class="btn btn-outline btn-lg" href="mailto:' + esc(p.email) + '">' + ICONS.mail + "<span>" + esc(p.email) + "</span></a>" +
@@ -273,12 +378,12 @@
     }).join("");
     document.getElementById("footer").innerHTML =
       "<p>© " + new Date().getFullYear() + " " + esc(D.person.name) + " · " + esc(D.person.location) + "</p>" +
-      '<p class="muted">' + D.projects.map(function (pr) { return esc(pr.name); }).join(", ").replace(/, ([^,]*)$/, " y $1") + " son proyectos personales que utilizan material de terceros; los derechos de personajes y viñetas pertenecen a sus autores. NOVA Audio y Renueva Hogar son marcas ficticias.</p>" +
+      '<p class="muted">' + D.projects.map(function (pr) { return esc(pr.name); }).join(", ").replace(/, ([^,]*)$/, " y $1") + " son proyectos personales que utilizan material de terceros; los derechos de personajes y viñetas pertenecen a sus autores. NOVA Audio y Renueva Hogar son marcas ficticias, y los negocios de las demos web también son ficticios.</p>" +
       '<p><a href="#inicio">Volver arriba</a></p>';
   }
 
   /* ---------- montaje ---------- */
-  main.innerHTML = renderHero() + D.projects.map(renderProject).join("") + renderAds() + renderStrengths() + renderAbout() + renderProcess() + renderTools() + renderContact();
+  main.innerHTML = renderHero() + D.projects.map(renderProject).join("") + renderDesigns() + renderWeb() + renderAds() + renderStrengths() + renderAbout() + renderProcess() + renderTools() + renderContact();
   renderNav();
 
   /* ---------- comportamiento ---------- */
@@ -307,6 +412,56 @@
     if (e.target.tagName !== "VIDEO") return;
     videos.forEach(function (v) { if (v !== e.target && !v.paused) v.pause(); });
   }, true);
+
+  // Visor de diseños: al tocar una miniatura se abre en grande.
+  // Sin soporte de <dialog>, el enlace abre la imagen directamente.
+  if (gallery.length && window.HTMLDialogElement) {
+    var lb = document.createElement("dialog");
+    lb.className = "lightbox";
+    lb.setAttribute("aria-label", "Diseño ampliado");
+    lb.innerHTML =
+      '<figure class="lb-fig"><img class="lb-img" alt=""><figcaption class="lb-cap"></figcaption></figure>' +
+      '<button type="button" class="lb-btn lb-close">' + ICONS.close + '<span class="sr-only">Cerrar</span></button>' +
+      (gallery.length > 1 ?
+        '<button type="button" class="lb-btn lb-prev">' + ICONS.prev + '<span class="sr-only">Diseño anterior</span></button>' +
+        '<button type="button" class="lb-btn lb-next">' + ICONS.next + '<span class="sr-only">Diseño siguiente</span></button>' : "");
+    document.body.appendChild(lb);
+    var lbImg = lb.querySelector(".lb-img"), lbCap = lb.querySelector(".lb-cap"), lbIndex = 0, lbOpener = null;
+    var showItem = function (i) {
+      lbIndex = (i + gallery.length) % gallery.length;
+      var it = gallery[lbIndex];
+      lbImg.src = it.full; lbImg.alt = it.alt; lbImg.width = it.width; lbImg.height = it.height;
+      lbCap.innerHTML = "<strong>" + esc(it.title) + "</strong> " +
+        '<span class="lb-count">' + (lbIndex + 1) + " / " + gallery.length + "</span>" +
+        waButton(it.wa, "Quiero algo así", "· " + it.title);
+    };
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-g]");
+      if (!a) return;
+      e.preventDefault();
+      lbOpener = a;
+      showItem(Number(a.dataset.g));
+      lb.showModal();
+    });
+    lb.addEventListener("click", function (e) {
+      if (e.target.closest(".lb-close") || e.target === lb) lb.close();
+      else if (e.target.closest(".lb-prev")) showItem(lbIndex - 1);
+      else if (e.target.closest(".lb-next")) showItem(lbIndex + 1);
+    });
+    lb.addEventListener("keydown", function (e) {
+      if (gallery.length < 2) return;
+      if (e.key === "ArrowLeft") showItem(lbIndex - 1);
+      if (e.key === "ArrowRight") showItem(lbIndex + 1);
+    });
+    var touchX = null;
+    lb.addEventListener("touchstart", function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchend", function (e) {
+      if (touchX === null || gallery.length < 2) return;
+      var dx = e.changedTouches[0].clientX - touchX; touchX = null;
+      if (Math.abs(dx) > 50) showItem(lbIndex + (dx < 0 ? 1 : -1));
+    });
+    lb.addEventListener("close", function () { if (lbOpener) lbOpener.focus(); });
+  }
 
   // Menú móvil.
   var toggle = document.querySelector(".nav-toggle");

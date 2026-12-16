@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invitación · Lucía y Mateo (proyecto demo)</title>
+  <meta name="description" content="Proyecto demo de Erick Jaime: invitación digital con cuenta regresiva y confirmación de asistencia para un evento ficticio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1f3b2d">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <p class="demo-bar">Proyecto demo · evento y nombres de ejemplo · <a href="../../#web">Hecho por Erick Jaime</a></p>
+
+  <header class="cover">
+    <p class="pre">Nos casamos</p>
+    <h1>Lucía <span>&amp;</span> Mateo</h1>
+    <p class="date" id="date-label">Sábado 20 de marzo de 2027 · 5:00 p. m.</p>
+    <div class="count" id="count" role="timer" aria-label="Cuenta regresiva para el evento">
+      <div><b id="d">--</b><span>días</span></div>
+      <div><b id="h">--</b><span>horas</span></div>
+      <div><b id="m">--</b><span>min</span></div>
+      <div><b id="s">--</b><span>seg</span></div>
+    </div>
+    <a class="btn-light" href="#rsvp">Confirmar asistencia</a>
+  </header>
+
+  <main>
+    <section class="block">
+      <h2>Con mucha alegría</h2>
+      <p>Queremos compartir contigo el día más especial de nuestras vidas. Tu presencia será nuestro mejor regalo.</p>
+    </section>
+
+    <section class="block timeline" aria-labelledby="prog">
+      <h2 id="prog">Programa</h2>
+      <ol>
+        <li><time>5:00 p. m.</time><span>Ceremonia</span></li>
+        <li><time>6:30 p. m.</time><span>Brindis y fotos</span></li>
+        <li><time>8:00 p. m.</time><span>Cena y fiesta</span></li>
+      </ol>
+    </section>
+
+    <section class="block place">
+      <h2>¿Dónde?</h2>
+      <p><strong>Casa hacienda de ejemplo</strong><br>Pachacámac, Lima</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Pachac%C3%A1mac%2C%20Lima" target="_blank" rel="noopener noreferrer">Cómo llegar (Google Maps)</a>
+      <p class="small">Código de vestimenta: formal · Colores sugeridos: verde y beige</p>
+    </section>
+
+    <section class="block" id="rsvp" aria-labelledby="rsvp-title">
+      <h2 id="rsvp-title">Confirma tu asistencia</h2>
+      <p class="small">Por favor, confirma antes del 1 de marzo.</p>
+      <form id="form" novalidate>
+        <label>Nombre y apellido
+          <input id="name" required autocomplete="name" placeholder="Ej.: Rosa Quispe">
+        </label>
+        <fieldset>
+          <legend>¿Asistirás?</legend>
+          <label class="opt"><input type="radio" name="go" value="si" checked> Sí, ahí estaré</label>
+          <label class="opt"><input type="radio" name="go" value="no"> No podré ir</label>
+        </fieldset>
+        <label id="guests-wrap">Número de personas (contándote)
+          <select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+        </label>
+        <label>Mensaje para los novios (opcional)
+          <textarea id="note" rows="3" placeholder="¡Felicidades!"></textarea>
+        </label>
+        <p class="error" id="error" role="alert" hidden>Escribe tu nombre para confirmar.</p>
+        <button class="btn" type="submit">Enviar confirmación por WhatsApp</button>
+      </form>
+      <div class="thanks" id="thanks" hidden tabindex="-1">
+        <p class="big">¡Gracias, <span id="thanks-name"></span>!</p>
+        <p>Se abrió WhatsApp con tu confirmación lista para enviar.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><p>En la versión real, la confirmación llega al WhatsApp de los novios.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta digital · Fogón Limeño (proyecto demo)</title>
+  <meta name="description" content="Proyecto demo de Erick Jaime: carta digital con QR, buscador y pedido por WhatsApp para un restaurante ficticio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2b1608">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <p class="demo-bar">Proyecto demo · negocio y precios de ejemplo · <a href="../../#web">Hecho por Erick Jaime</a></p>
+
+  <header class="top">
+    <div class="top-row">
+      <div>
+        <p class="kicker">Cocina criolla · Lima</p>
+        <h1>Fogón Limeño</h1>
+      </div>
+      <button type="button" class="qr-btn" id="qr-open" aria-haspopup="dialog">
+        <img src="qr.svg" alt="" width="40" height="40"><span>Ver QR</span>
+      </button>
+    </div>
+    <label class="search">
+      <span class="sr-only">Buscar en la carta</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" id="q" placeholder="Buscar: lomo, ceviche, chicha…" autocomplete="off">
+    </label>
+    <nav class="cats" id="cats" aria-label="Categorías"></nav>
+  </header>
+
+  <main id="menu" aria-live="polite"></main>
+  <p class="empty" id="empty" hidden>No encontramos ese plato. Prueba con otra palabra.</p>
+
+  <footer class="foot">
+    <p>En la versión real, el pedido llega directo al WhatsApp del restaurante.</p>
+  </footer>
+
+  <div class="order" id="order" hidden>
+    <label class="table">Mesa
+      <input type="number" id="mesa" min="1" max="99" inputmode="numeric" placeholder="N.º">
+    </label>
+    <a class="order-btn" id="order-btn" href="#" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span>Pedir por WhatsApp · <b id="order-count">0</b> · <b id="order-total">S/ 0</b></span>
+    </a>
+  </div>
+
+  <dialog class="qr-modal" id="qr-modal" aria-labelledby="qr-title">
+    <h2 id="qr-title">Así se ve el QR de cada mesa</h2>
+    <img src="qr.svg" alt="Código QR que abre esta carta digital" width="220" height="220">
+    <p>El cliente lo escanea con la cámara del celular y abre la carta al instante, sin descargar nada.</p>
+    <form method="dialog"><button class="close-btn">Cerrar</button></form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

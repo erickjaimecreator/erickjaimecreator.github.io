@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo · Kuyay Regalos (proyecto demo)</title>
+  <meta name="description" content="Proyecto demo de Erick Jaime: catálogo de tienda con carrito y pedido por WhatsApp para un negocio ficticio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#3f2a66">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <p class="demo-bar">Proyecto demo · tienda y precios de ejemplo · <a href="../../#web">Hecho por Erick Jaime</a></p>
+
+  <header class="top">
+    <div>
+      <p class="kicker">Regalos hechos a mano</p>
+      <h1>Kuyay Regalos</h1>
+    </div>
+    <button type="button" class="cart-btn" id="cart-open" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11h10.6L21 7.5H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></svg>
+      <span class="sr-only">Abrir carrito,</span>
+      <span class="badge" id="badge" aria-live="polite">0</span>
+    </button>
+  </header>
+
+  <section class="hero">
+    <p>Envíos en Lima · Pago contra entrega o Yape</p>
+    <h2>Detalles que dicen <em>te quiero</em></h2>
+  </section>
+
+  <nav class="filters" id="filters" aria-label="Categorías"></nav>
+  <main><ul class="grid" id="grid"></ul></main>
+
+  <footer class="foot"><p>En la versión real, el pedido llega directo al WhatsApp de la tienda.</p></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="cart" id="cart" aria-labelledby="cart-title">
+    <div class="cart-head">
+      <h2 id="cart-title">Tu carrito</h2>
+      <form method="dialog"><button class="x" aria-label="Cerrar carrito">✕</button></form>
+    </div>
+    <ul class="lines" id="lines"></ul>
+    <p class="cart-empty" id="cart-empty">Tu carrito está vacío. Agrega algo bonito 🙂</p>
+    <div class="cart-foot" id="cart-foot">
+      <p class="total">Total <b id="total">S/ 0</b></p>
+      <label>Tu nombre <input id="nombre" autocomplete="name" placeholder="Ej.: Ana"></label>
+      <label>Distrito de entrega <input id="distrito" placeholder="Ej.: Surco"></label>
+      <a class="wa" id="wa" href="#" target="_blank" rel="noopener noreferrer">Enviar pedido por WhatsApp</a>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
