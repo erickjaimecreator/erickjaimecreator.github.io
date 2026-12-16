@@ -300,7 +300,7 @@ window.PORTFOLIO = {
   */
   designs: {
     intro:
-      "Flyers, piezas para redes e imágenes para negocios. Toca cualquier diseño para verlo en grande y escríbeme si quieres algo así para tu marca.",
+      "Flyers, polos, piezas de imprenta, etiquetas e imágenes para negocios. Toca cualquier diseño para verlo en grande y escríbeme si quieres algo así para tu marca.",
     disclaimer:
       "Piezas hechas con inteligencia artificial y herramientas de edición. Los personajes que aparecen en mis canales pertenecen a sus autores.",
     categories: [
@@ -356,6 +356,114 @@ window.PORTFOLIO = {
           }
         ]
       },
+      {
+        id: "polos",
+        name: "Diseños para polos",
+        items: [
+          {
+            title: "Tu marca de ropa",
+            desc: "Estampado urbano «Hecho en Lima» en PNG sin fondo, listo para DTF o sublimación.",
+            thumb: "assets/disenos/polo-urbano-sm.webp",
+            full: "assets/disenos/polo-urbano.webp",
+            original: "assets/disenos/polo-urbano.jpg",
+            width: 1080, height: 1350,
+            alt: "Polo negro con el estampado «Hecho en Lima», un sol naranja y el texto «Barrio 15 · Est. 2026», junto al mismo diseño como archivo sin fondo.",
+            wa: "Hola Erick, vi tu diseño de polo «Hecho en Lima» y quiero diseños para mi marca de ropa."
+          },
+          {
+            title: "Polos de promoción",
+            desc: "Espalda con «Promo 2026» y los nombres de todo el salón.",
+            thumb: "assets/disenos/polo-promocion-sm.webp",
+            full: "assets/disenos/polo-promocion.webp",
+            original: "assets/disenos/polo-promocion.jpg",
+            width: 1080, height: 1350,
+            alt: "Espalda de un polo blanco con «5.º B · Promo 2026 · Los últimos en salir» y una lista de 24 nombres en dos columnas.",
+            wa: "Hola Erick, vi tu diseño de polo de promoción y quiero uno para mi grupo."
+          },
+          {
+            title: "Uniformes con tu logo",
+            desc: "Logo en el pecho para cafeterías, tiendas y delivery.",
+            thumb: "assets/disenos/polo-negocio-sm.webp",
+            full: "assets/disenos/polo-negocio.webp",
+            original: "assets/disenos/polo-negocio.jpg",
+            width: 1080, height: 1350,
+            alt: "Polo mostaza con el logo circular «Café La Esquina» en el pecho y una ampliación del logo.",
+            wa: "Hola Erick, vi tu diseño de uniforme con logo y quiero polos para mi negocio."
+          }
+        ]
+      },
+      {
+        id: "imprenta",
+        name: "Diseño para imprenta",
+        items: [
+          {
+            title: "Tarjetas de presentación",
+            desc: "Anverso y reverso en 9 × 5.5 cm, en PDF con sangrado.",
+            thumb: "assets/disenos/tarjetas-sm.webp",
+            full: "assets/disenos/tarjetas.webp",
+            original: "assets/disenos/tarjetas.jpg",
+            width: 1080, height: 1350,
+            alt: "Dos tarjetas de presentación: el anverso verde con el logo «Ríos & Asociados, estudio contable» y el reverso crema con nombre, cargo, teléfono, correo, dirección y un código QR.",
+            wa: "Hola Erick, vi tus tarjetas de presentación y quiero unas para mi negocio."
+          },
+          {
+            title: "Volantes para repartir",
+            desc: "Volante A5 a todo color para un gimnasio.",
+            thumb: "assets/disenos/volante-sm.webp",
+            full: "assets/disenos/volante.webp",
+            original: "assets/disenos/volante.jpg",
+            width: 1080, height: 1350,
+            alt: "Volante negro de «Fuerza Gym» con el título «Empieza hoy mismo», una pesa amarilla y la promoción «Matrícula gratis todo enero».",
+            wa: "Hola Erick, vi tu volante y quiero volantes para mi negocio."
+          },
+          {
+            title: "Banners y gigantografías",
+            desc: "Banner roll-up de 80 × 200 cm para una pollería.",
+            thumb: "assets/disenos/banner-sm.webp",
+            full: "assets/disenos/banner.webp",
+            original: "assets/disenos/banner.jpg",
+            width: 1080, height: 1350,
+            alt: "Banner roll-up rojo de la «Pollería El Brasero» con un pollo dorado, el texto «Pollo a la brasa, 1/4 + papas + ensalada» y el precio S/ 15.90.",
+            wa: "Hola Erick, vi tu banner y quiero uno para mi local."
+          }
+        ]
+      },
+      {
+        id: "etiquetas",
+        name: "Etiquetas y empaques",
+        items: [
+          {
+            title: "Etiquetas para velas y cosmética",
+            desc: "Etiqueta morada para una vela de soya, en el frasco y en plano.",
+            thumb: "assets/disenos/vela-sm.webp",
+            full: "assets/disenos/vela.webp",
+            original: "assets/disenos/vela.jpg",
+            width: 1080, height: 1350,
+            alt: "Vela en frasco de vidrio con la etiqueta morada «Calma, vela de soya, lavanda y vainilla, 180 g», junto a la etiqueta en plano.",
+            wa: "Hola Erick, vi tu etiqueta de vela y quiero etiquetas para mis productos."
+          },
+          {
+            title: "Etiquetas para productos naturales",
+            desc: "Etiqueta para un frasco de miel de 500 g.",
+            thumb: "assets/disenos/miel-sm.webp",
+            full: "assets/disenos/miel.webp",
+            original: "assets/disenos/miel.jpg",
+            width: 1080, height: 1350,
+            alt: "Frasco de miel con la etiqueta crema «Abeja Andina, miel de abeja pura, Oxapampa, Perú, 500 g» y un ícono de abeja.",
+            wa: "Hola Erick, vi tu etiqueta de miel y quiero etiquetas para mis productos."
+          },
+          {
+            title: "Etiquetas para salsas y cremas",
+            desc: "Etiqueta para una botella de crema de rocoto casera.",
+            thumb: "assets/disenos/aji-sm.webp",
+            full: "assets/disenos/aji.webp",
+            original: "assets/disenos/aji.jpg",
+            width: 1080, height: 1350,
+            alt: "Botella roja con la etiqueta verde «Doña Tere, crema de rocoto, picante, 250 ml», junto a la etiqueta en plano.",
+            wa: "Hola Erick, vi tu etiqueta de salsa y quiero etiquetas para mis productos."
+          }
+        ]
+      },
       /* Categorías ocultas hasta que tengan imágenes: */
       { id: "productos", name: "Imágenes para productos", items: [] },
       { id: "promociones", name: "Promociones y ofertas", items: [] },
@@ -369,7 +477,7 @@ window.PORTFOLIO = {
         { name: "Paquete de 5 flyers", detail: "Para un mismo negocio · S/ 26 c/u", price: "S/ 130", badge: "Ahorras S/ 20" },
         { name: "Paquete de 10 flyers", detail: "Para un mismo negocio · S/ 24 c/u", price: "S/ 240", badge: "Mejor precio · Ahorras S/ 60", best: true }
       ],
-      extra: "Reels, videos y diseños especiales: cotización según complejidad.",
+      extra: "Polos, imprenta, etiquetas, reels y diseños especiales: cotización según proyecto.",
       delivery: "Entrega digital en JPG o PNG.",
       wa: "Hola Erick, quiero cotizar flyers para mi negocio. ¿Me cuentas cómo empezamos?"
     }
@@ -533,7 +641,7 @@ window.PORTFOLIO = {
     items: [
       { href: "#publicidad", title: "Reels y anuncios publicitarios", desc: "Videos que venden tu producto o servicio.", img: "assets/img/elige-reels.webp", theme: "reels" },
       { href: "#web", title: "Páginas web para negocios", desc: "Cartas QR, catálogos e invitaciones. Pruébalas.", img: "assets/img/elige-web.webp", theme: "web" },
-      { href: "#disenos", title: "Diseños y flyers", desc: "Piezas para redes y precios de lanzamiento.", img: "assets/disenos/flyer-servicios-ia-sm.webp", theme: "design" },
+      { href: "#disenos", title: "Diseños, polos y etiquetas", desc: "Flyers, imprenta, ropa y empaques.", img: "assets/disenos/flyer-servicios-ia-sm.webp", theme: "design" },
       { href: "#proyectos", title: "Mis canales y contenido audiovisual", desc: "5 canales propios y más de 130 videos.", logos: ["assets/logos/fullshowtv.webp", "assets/logos/mangaverse.webp", "assets/logos/fandomiatv.webp"], theme: "channels" }
     ]
   },
