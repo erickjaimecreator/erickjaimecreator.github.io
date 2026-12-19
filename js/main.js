@@ -305,7 +305,7 @@
           "<div><h3>" + esc(L.listTitle) + '</h3><ul class="lives-list">' + L.list.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul></div>" +
           "<div><h3>" + esc(L.stepsTitle) + '</h3><ol class="lives-steps">' + L.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" +
             '<p class="demo-price">' + esc(L.price) + "</p>" +
-            waButton(L.wa, "Quiero mis animaciones", "", "btn-md") + "</div>" +
+            '<div class="btn-row"><a class="btn btn-outline" href="' + esc(L.catalog) + '">Ver el catálogo completo</a>' + waButton(L.wa, "Quiero mis animaciones", "", "btn-md") + "</div></div>" +
         "</div>" +
       "</div>" +
     "</section>";

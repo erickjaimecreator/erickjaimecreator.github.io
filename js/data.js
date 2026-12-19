@@ -536,8 +536,8 @@ window.PORTFOLIO = {
       "Diseños originales. Los nombres que aparecen son ejemplos y la marca «MUESTRA» no sale en tu pedido.",
     videos: [
       {
-        title: "6 animaciones para tu batalla",
-        desc: "Top Donador, Guantes, VS, Victoria, Gracias por el regalo y Ruleta de castigos.",
+        title: "Animaciones para tu batalla",
+        desc: "Top Donador, Guantes, VS, Victoria y Gracias por el regalo.",
         src: "assets/video/live-catalogo-1.mp4", poster: "assets/posters/live-catalogo-1.webp", duration: "0:36"
       },
       {
@@ -556,8 +556,8 @@ window.PORTFOLIO = {
         src: "assets/video/live-guantes.mp4", poster: "assets/posters/live-guantes.webp", duration: "0:18"
       }
     ],
-    listTitle: "14 animaciones para elegir",
-    list: ["Top Donador", "Guantes", "VS", "Victoria", "Gracias por el regalo", "Ruleta de castigos", "Manda el quiéreme", "MVP de la batalla", "Nuevo MVP", "Tap tap", "Hazte SuperFan", "Nuevo SuperFan", "Llegó el Top 1", "Flyer Batalla oficial"],
+    listTitle: "Animaciones para elegir",
+    list: ["Top Donador", "Guantes", "VS", "Victoria", "Gracias por el regalo", "Manda el quiéreme", "MVP de la batalla", "Nuevo MVP", "Tap tap", "Hazte SuperFan", "Nuevo SuperFan", "Llegó el Top 1", "Flyer Batalla oficial"],
     stepsTitle: "Así de fácil",
     steps: [
       "Eliges tus animaciones y me envías tu nombre.",
@@ -565,6 +565,7 @@ window.PORTFOLIO = {
       "Las añades en TikTok LIVE Studio y presionas ▶ cuando quieras."
     ],
     price: "Cotización según proyecto",
+    catalog: "animaciones/",
     wa: "Hola Erick, vi tus animaciones para lives y quiero unas con mi nombre."
   },
 
