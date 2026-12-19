@@ -6,6 +6,8 @@ body{margin:0;background:radial-gradient(700px 460px at 0 0,rgba(255,46,196,.24)
 .marca{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}.marca span{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#ff5a3c;color:#1a0f0c;font-size:.85rem}
 .ir{font-weight:600;font-size:.92rem}
 .intro{padding:44px 0 22px}.intro h1{font-size:clamp(2.2rem,7vw,4rem);font-weight:800}.intro p{max-width:60ch;color:#d3c5ee;font-size:1.06rem;margin:14px 0 0}
+.temporada{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-block:0 24px;padding:22px 24px;border-radius:20px;background:linear-gradient(120deg,#a50d1a,#c8232c 55%,#0d7036);border:2px solid #ffd23c}.temporada h2{font-size:clamp(1.3rem,3.4vw,1.8rem)}.temporada p{margin:6px 0 0}.temporada.anio{background:linear-gradient(120deg,#1b1204,#6b4706 60%,#b9800f)}.tb{display:flex;flex-wrap:wrap;gap:10px}.temporada .btn{border:0;cursor:pointer;font:700 1rem Inter,sans-serif;background:#ffd23c;color:#3a1600}
+.chip.fiesta{border-color:#ffd23c}
 .filtros{position:sticky;top:0;z-index:5;background:rgba(26,8,56,.94);padding:10px 0;border-block:1px solid rgba(255,46,196,.3)}
 .fila{display:flex;gap:8px;overflow-x:auto;padding:4px;scrollbar-width:none}.fila::-webkit-scrollbar{display:none}
 .chip{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.05);color:inherit;font:600 .92rem Inter,sans-serif;cursor:pointer}
