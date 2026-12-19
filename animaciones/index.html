@@ -22,22 +22,29 @@
 <body>
 <header class="top"><div class="wrap top-in">
   <a class="marca" href="../"><span aria-hidden="true">EJ</span>Erick Jaime</a>
-  <a class="ir" href="#personalizado">Diseño personalizado</a>
+  <nav aria-label="Catálogo"><a href="#packs">Packs</a><a href="#personalizado">Diseño personalizado</a><a href="#pedir-como">Cómo pedir</a></nav>
 </div></header>
 <main>
-  <section class="wrap intro">
-    <h1>Animaciones para tu LIVE</h1>
-    <p>Mira los videos, elige las que te gusten y pídelas por WhatsApp con su código. Van sin fondo y con sonido, encima de tu transmisión.</p>
-  </section>
-  <section class="wrap temporada" id="temporada" hidden><div><h2 id="tt"></h2><p id="tp"></p></div><div class="tb" id="tb"></div></section>
-  <div class="filtros"><div class="wrap">
-    <div class="fila" id="cats" role="group" aria-label="Tipo de animación"></div>
-    <div class="fila" id="estilos" role="group" aria-label="Estilo"></div>
+  <section class="hero"><div class="wrap hero-in">
+    <div>
+      <p class="total" id="total"></p>
+      <h1>Animaciones que encienden tu LIVE</h1>
+      <p class="bajada">Aparecen encima de tu transmisión, sin fondo y con sonido. Elige la tuya, mándame el código y listo.</p>
+      <div class="acciones"><a class="btn" href="#packs">Ver packs</a><a class="btn linea" href="#llamativas">Ver animaciones</a></div>
+    </div>
+    <div class="muro" id="muro" aria-hidden="true"></div>
+  </div></section>
+  <div class="barra" id="barra"><div class="wrap">
+    <form id="buscador" role="search"><label for="q">¿Tienes un código?</label><div class="caja-q"><input id="q" type="search" placeholder="Escríbelo aquí: NV-01" autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="submit">Buscar</button></div></form>
+    <div class="colores" id="colores" role="group" aria-label="Filtrar por color"></div>
   </div></div>
-  <section class="wrap" aria-label="Catálogo">
-    <p class="cuenta" id="cuenta" role="status"></p>
-    <ul class="grid" id="grid"></ul>
+  <section class="wrap temporada" id="temporada" hidden><div><h2 id="tt"></h2><p id="tp"></p></div><div class="tb" id="tb"></div></section>
+  <nav class="wrap accesos" id="accesos" aria-label="Secciones"></nav>
+  <section class="wrap res" id="res" aria-label="Resultados" hidden>
+    <div class="res-cab"><p id="cuenta" role="status"></p><button type="button" class="vaciar" id="limpiar">Volver al catálogo</button></div>
+    <div class="grid" id="rgrid"></div><div class="packs" id="rpacks"></div>
   </section>
+  <div id="casa"></div>
   <section class="wrap info">
     <div class="caja" id="personalizado">
       <h2>¿No encuentras tu estilo?</h2>
@@ -45,14 +52,26 @@
       <p><strong>Cotización según proyecto.</strong></p>
       <a class="btn" id="custom" target="_blank" rel="noopener noreferrer">Quiero un diseño personalizado</a>
     </div>
-    <div class="caja">
+    <div class="caja" id="pedir-como">
       <h2>Cómo pedir</h2>
-      <ol><li>Elige una o varias animaciones.</li><li>Envíame los códigos por WhatsApp.</li><li>Después del pago recibes los archivos sin marca de agua y un video que te enseña a usarlos.</li></ol>
+      <ol><li>Elige una animación, varias o un pack.</li><li>Envíame los códigos por WhatsApp.</li><li>Después del pago recibes los archivos sin marca de agua y un video que te enseña a usarlos.</li></ol>
       <p class="nota">Hechas para TikTok LIVE Studio. Los nombres de los ejemplos son ficticios.</p>
     </div>
   </section>
 </main>
 <footer class="wrap">© 2026 Erick Jaime · Lima, Perú. Diseños originales. <a href="../">Ver todo mi trabajo</a></footer>
+<dialog id="ficha" aria-labelledby="ftit"><div class="ficha-in">
+  <button type="button" id="fcerrar" aria-label="Cerrar">✕</button>
+  <div class="visor"><video id="fvideo" playsinline controls loop controlslist="nodownload noplaybackrate" disablepictureinpicture></video></div>
+  <div class="datos">
+    <p class="fsec" id="fsec"></p><h2 id="ftit"></h2><p class="codigo">Código <span class="cod" id="fcod"></span></p><p id="fdesc"></p>
+    <p class="fcolt" id="fcolt"></p><div class="puntos" id="fcol" role="group" aria-labelledby="fcolt"></div>
+    <h3>Qué recibes</h3><ul class="inc" id="finc"></ul>
+    <p class="nota">Precio: cotización según proyecto.</p>
+    <div class="acciones"><button type="button" class="elige" id="felige"></button><a class="btn" id="fwa" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a></div>
+    <p class="fpk" id="fpk"></p><button type="button" class="vaciar" id="fcomp">Copiar enlace</button>
+  </div>
+</div></dialog>
 <div class="pedido" id="pedido" hidden><div class="wrap">
   <p><strong id="ptotal"></strong><span id="pcod"></span></p>
   <button type="button" class="vaciar" id="vaciar">Quitar todas</button>
