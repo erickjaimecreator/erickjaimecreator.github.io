@@ -525,6 +525,49 @@ window.PORTFOLIO = {
     ]
   },
 
+  /*
+    ANIMACIONES PARA LIVES (sección #lives)
+    Muestras con marca de agua y nombres ficticios. Videos 720×1280 en assets/video/.
+  */
+  lives: {
+    intro:
+      "¿Haces batallas en TikTok LIVE? Creo animaciones 3D con tu nombre, tu sonido y sin fondo: aparecen encima de tu transmisión cuando tú quieras.",
+    note:
+      "Diseños originales. Los nombres que aparecen son ejemplos y la marca «MUESTRA» no sale en tu pedido.",
+    videos: [
+      {
+        title: "6 animaciones para tu batalla",
+        desc: "Top Donador, Guantes, VS, Victoria, Gracias por el regalo y Ruleta de castigos.",
+        src: "assets/video/live-catalogo-1.mp4", poster: "assets/posters/live-catalogo-1.webp", duration: "0:36"
+      },
+      {
+        title: "Nuevas animaciones para tu live",
+        desc: "Manda el quiéreme, MVP, Tap tap, SuperFan, Llegó el Top 1 y Batalla oficial.",
+        src: "assets/video/live-catalogo-2.mp4", poster: "assets/posters/live-catalogo-2.webp", duration: "0:40"
+      },
+      {
+        title: "Manda el quiéreme",
+        desc: "Un corazón 3D con corona que anima a tu público a enviar el regalo.",
+        src: "assets/video/live-quiereme.mp4", poster: "assets/posters/live-quiereme.webp", duration: "0:18"
+      },
+      {
+        title: "¡Activaron los guantes!",
+        desc: "Para que todo el live se entere en el momento más fuerte de la batalla.",
+        src: "assets/video/live-guantes.mp4", poster: "assets/posters/live-guantes.webp", duration: "0:18"
+      }
+    ],
+    listTitle: "14 animaciones para elegir",
+    list: ["Top Donador", "Guantes", "VS", "Victoria", "Gracias por el regalo", "Ruleta de castigos", "Manda el quiéreme", "MVP de la batalla", "Nuevo MVP", "Tap tap", "Hazte SuperFan", "Nuevo SuperFan", "Llegó el Top 1", "Flyer Batalla oficial"],
+    stepsTitle: "Así de fácil",
+    steps: [
+      "Eliges tus animaciones y me envías tu nombre.",
+      "Las recibes por WhatsApp, con sonido y un video que te enseña a usarlas.",
+      "Las añades en TikTok LIVE Studio y presionas ▶ cuando quieras."
+    ],
+    price: "Cotización según proyecto",
+    wa: "Hola Erick, vi tus animaciones para lives y quiero unas con mi nombre."
+  },
+
   /* Lo que aporto: se muestra antes de "Sobre mí". */
   strengths: {
     title: "Lo que puedo aportar a tu equipo",
@@ -642,13 +685,15 @@ window.PORTFOLIO = {
       { href: "#publicidad", title: "Reels y anuncios publicitarios", desc: "Videos que venden tu producto o servicio.", img: "assets/img/elige-reels.webp", theme: "reels" },
       { href: "#web", title: "Páginas web para negocios", desc: "Cartas QR, catálogos e invitaciones. Pruébalas.", img: "assets/img/elige-web.webp", theme: "web" },
       { href: "#disenos", title: "Diseños, polos y etiquetas", desc: "Flyers, imprenta, ropa y empaques.", img: "assets/disenos/flyer-servicios-ia-sm.webp", theme: "design" },
-      { href: "#proyectos", title: "Mis canales y contenido audiovisual", desc: "5 canales propios y más de 130 videos.", logos: ["assets/logos/fullshowtv.webp", "assets/logos/mangaverse.webp", "assets/logos/fandomiatv.webp"], theme: "channels" }
+      { href: "#proyectos", title: "Mis canales y contenido audiovisual", desc: "5 canales propios y más de 130 videos.", logos: ["assets/logos/fullshowtv.webp", "assets/logos/mangaverse.webp", "assets/logos/fandomiatv.webp"], theme: "channels" },
+      { href: "#lives", title: "Animaciones para TikTok LIVE", desc: "Con tu nombre y sin fondo, para tus batallas.", img: "assets/posters/live-quiereme.webp", theme: "lives" }
     ]
   },
 
   nav: [
     { label: "Proyectos", href: "#proyectos" },
     { label: "Diseños y webs", href: "#disenos" },
+    { label: "Lives", href: "#lives" },
     { label: "Publicidad", href: "#publicidad" },
     { label: "Aporto", href: "#aporto" },
     { label: "Sobre mí", href: "#sobre-mi" },

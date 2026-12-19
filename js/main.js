@@ -288,6 +288,29 @@
     "</section>";
   }
 
+  /* ---------- Animaciones para TikTok LIVE ---------- */
+  function renderLives() {
+    var L = D.lives;
+    if (!L) return "";
+    return '<section class="lives" id="lives" aria-labelledby="lives-title">' +
+      '<div class="wrap">' +
+        '<div class="process-head reveal">' +
+          '<p class="eyebrow">Para streamers</p>' +
+          '<h2 id="lives-title">Animaciones para lives</h2>' +
+          "<p>" + esc(L.intro) + "</p>" +
+          '<p class="designs-flag">' + esc(L.note) + "</p>" +
+        "</div>" +
+        '<div class="lives-clips">' + L.videos.map(function (v) { return clip(v, "h3"); }).join("") + "</div>" +
+        '<div class="lives-info reveal">' +
+          "<div><h3>" + esc(L.listTitle) + '</h3><ul class="lives-list">' + L.list.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul></div>" +
+          "<div><h3>" + esc(L.stepsTitle) + '</h3><ol class="lives-steps">' + L.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" +
+            '<p class="demo-price">' + esc(L.price) + "</p>" +
+            waButton(L.wa, "Quiero mis animaciones", "", "btn-md") + "</div>" +
+        "</div>" +
+      "</div>" +
+    "</section>";
+  }
+
   function renderStrengths() {
     var S = D.strengths;
     if (!S) return "";
@@ -378,7 +401,7 @@
       '<div class="wrap contact-inner reveal">' +
         '<p class="eyebrow">Contacto</p>' +
         '<h2 id="contact-title">¿Tienes un proyecto en mente?</h2>' +
-        "<p>Escríbeme por WhatsApp o por correo. Estoy disponible para empleos y proyectos de creación de contenido, edición de video, diseño de flyers y piezas para redes, páginas web para negocios, automatización con IA, manejo de redes sociales y presentación frente a cámara.</p>" +
+        "<p>Escríbeme por WhatsApp o por correo. Estoy disponible para empleos y proyectos de creación de contenido, edición de video, diseño de flyers y piezas para redes, páginas web para negocios, animaciones para lives, automatización con IA, manejo de redes sociales y presentación frente a cámara.</p>" +
         '<div class="contact-actions">' +
           '<a class="btn btn-primary btn-lg" href="' + esc(p.whatsappUrl) + '" target="_blank" rel="noopener noreferrer">' + ICONS.whatsapp + "<span>WhatsApp " + esc(p.whatsappLabel) + '</span><span class="sr-only"> (se abre en otra pestaña)</span></a>' +
           '<a class="btn btn-outline btn-lg" href="mailto:' + esc(p.email) + '">' + ICONS.mail + "<span>" + esc(p.email) + "</span></a>" +
@@ -400,7 +423,7 @@
   }
 
   /* ---------- montaje ---------- */
-  main.innerHTML = renderHero() + D.projects.map(renderProject).join("") + renderDesigns() + renderWeb() + renderAds() + renderStrengths() + renderAbout() + renderProcess() + renderTools() + renderContact();
+  main.innerHTML = renderHero() + D.projects.map(renderProject).join("") + renderDesigns() + renderWeb() + renderLives() + renderAds() + renderStrengths() + renderAbout() + renderProcess() + renderTools() + renderContact();
   renderNav();
 
   /* ---------- comportamiento ---------- */
