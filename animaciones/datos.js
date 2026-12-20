@@ -263,7 +263,7 @@ window.CATALOGO = {
   },
   {
    "codigo": "GU-01",
-   "cat": "Batalla",
+   "cat": "Potenciadores",
    "titulo": "Guantes",
    "estilo": "Morado neón",
    "clave": "galaxia",
@@ -548,6 +548,231 @@ window.CATALOGO = {
    "clave": "dorado",
    "nombre": true,
    "nota": "Con fuegos artificiales"
+  },
+  {
+   "codigo": "PT-01",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x2",
+   "estilo": "Morado neón",
+   "clave": "galaxia",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-02",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x2",
+   "estilo": "Fuego",
+   "clave": "fuego",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-03",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x2",
+   "estilo": "Hielo",
+   "clave": "hielo",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-04",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x2",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-05",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x2",
+   "estilo": "Rosa dulce",
+   "clave": "rosa",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-06",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x3",
+   "estilo": "Morado neón",
+   "clave": "galaxia",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-07",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x3",
+   "estilo": "Fuego",
+   "clave": "fuego",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-08",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x3",
+   "estilo": "Hielo",
+   "clave": "hielo",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-09",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x3",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-10",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x3",
+   "estilo": "Rosa dulce",
+   "clave": "rosa",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-11",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x4",
+   "estilo": "Morado neón",
+   "clave": "galaxia",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-12",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x4",
+   "estilo": "Fuego",
+   "clave": "fuego",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-13",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x4",
+   "estilo": "Hielo",
+   "clave": "hielo",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-14",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x4",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-15",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x4",
+   "estilo": "Rosa dulce",
+   "clave": "rosa",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-16",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x5",
+   "estilo": "Morado neón",
+   "clave": "galaxia",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-17",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x5",
+   "estilo": "Fuego",
+   "clave": "fuego",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-18",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x5",
+   "estilo": "Hielo",
+   "clave": "hielo",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-19",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x5",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-20",
+   "cat": "Potenciadores",
+   "titulo": "Potenciador x5",
+   "estilo": "Rosa dulce",
+   "clave": "rosa",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-21",
+   "cat": "Potenciadores",
+   "titulo": "Caja de regalo activada",
+   "estilo": "Morado neón",
+   "clave": "galaxia",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-22",
+   "cat": "Potenciadores",
+   "titulo": "Caja de regalo activada",
+   "estilo": "Fuego",
+   "clave": "fuego",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-23",
+   "cat": "Potenciadores",
+   "titulo": "Caja de regalo activada",
+   "estilo": "Hielo",
+   "clave": "hielo",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-24",
+   "cat": "Potenciadores",
+   "titulo": "Caja de regalo activada",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "PT-25",
+   "cat": "Potenciadores",
+   "titulo": "Caja de regalo activada",
+   "estilo": "Rosa dulce",
+   "clave": "rosa",
+   "nombre": false,
+   "nota": ""
   }
  ],
  "disenos": {
@@ -615,6 +840,26 @@ window.CATALOGO = {
    "desc": "Flyer animado con fotos, fecha y hora para anunciar tu batalla.",
    "seg": 8
   },
+  "Potenciador x2": {
+   "desc": "La X y el 2 chocan y saltan rayos: ¡los puntos valen doble!",
+   "seg": 5.6
+  },
+  "Potenciador x3": {
+   "desc": "Despegan tres cohetes y dan vueltas alrededor del x3.",
+   "seg": 6
+  },
+  "Potenciador x4": {
+   "desc": "Un medidor sube del 1 al 4 hasta reventar.",
+   "seg": 6
+  },
+  "Potenciador x5": {
+   "desc": "Caen cinco estrellas, golpea el x5 y se pone la corona.",
+   "seg": 6.4
+  },
+  "Caja de regalo activada": {
+   "desc": "La caja se carga de energía, revienta y salen los premios.",
+   "seg": 6.4
+  },
   "Feliz Navidad": {
    "desc": "Letras 3D con gorro navideño, luces que parpadean y nieve.",
    "seg": 6.5
@@ -681,6 +926,11 @@ window.CATALOGO = {
    "cat": "Regalos y likes",
    "icono": "🎁",
    "desc": "Pide, agradece y llega a tu meta."
+  },
+  {
+   "cat": "Potenciadores",
+   "icono": "⚡",
+   "desc": "Guantes, x2, x3, x4, x5 y caja de regalo: anúncialos en plena batalla."
   },
   {
    "cat": "Batalla",
@@ -801,10 +1051,10 @@ window.CATALOGO = {
    "items": [
     "BV-01",
     "TT-01",
-    "GR-01",
-    "TD-01",
-    "GU-01",
-    "VI-01"
+    "PT-01",
+    "PT-06",
+    "PT-16",
+    "PT-21"
    ]
   },
   {
@@ -892,6 +1142,71 @@ window.CATALOGO = {
     "SF-01",
     "SF-02"
    ]
+  },
+  {
+   "codigo": "PK-17",
+   "titulo": "Pack Potenciadores Morado",
+   "grupo": "Potenciadores",
+   "clave": "galaxia",
+   "items": [
+    "PT-01",
+    "PT-06",
+    "PT-11",
+    "PT-16",
+    "PT-21"
+   ]
+  },
+  {
+   "codigo": "PK-18",
+   "titulo": "Pack Potenciadores Fuego",
+   "grupo": "Potenciadores",
+   "clave": "fuego",
+   "items": [
+    "PT-02",
+    "PT-07",
+    "PT-12",
+    "PT-17",
+    "PT-22"
+   ]
+  },
+  {
+   "codigo": "PK-19",
+   "titulo": "Pack Potenciadores Hielo",
+   "grupo": "Potenciadores",
+   "clave": "hielo",
+   "items": [
+    "PT-03",
+    "PT-08",
+    "PT-13",
+    "PT-18",
+    "PT-23"
+   ]
+  },
+  {
+   "codigo": "PK-20",
+   "titulo": "Pack Potenciadores Dorado",
+   "grupo": "Potenciadores",
+   "clave": "dorado",
+   "items": [
+    "PT-04",
+    "PT-09",
+    "PT-14",
+    "PT-19",
+    "PT-24"
+   ]
+  },
+  {
+   "codigo": "PK-21",
+   "titulo": "Pack Potenciadores Rosa",
+   "grupo": "Potenciadores",
+   "clave": "rosa",
+   "items": [
+    "PT-05",
+    "PT-10",
+    "PT-15",
+    "PT-20",
+    "PT-25"
+   ]
   }
  ],
  "temporada": {
@@ -909,6 +1224,8 @@ window.CATALOGO = {
   ]
  },
  "llamativas": [
+  "Potenciador x5",
+  "Caja de regalo activada",
   "Estrella que saluda",
   "Letrero neón",
   "Nuevo MVP",
@@ -917,5 +1234,12 @@ window.CATALOGO = {
   "Corona de laureles",
   "VS",
   "Batalla oficial"
+ ],
+ "nuevos": [
+  "Potenciador x2",
+  "Potenciador x3",
+  "Potenciador x4",
+  "Potenciador x5",
+  "Caja de regalo activada"
  ]
 };

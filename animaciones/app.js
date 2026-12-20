@@ -94,12 +94,12 @@
     TEMP.forEach(function (c) { $("tb").append(elem('<a class="btn oro" href="#' + id(c) + '">Ver ' + c + "</a>")); });
     casa.append(seccion("destacadas", "🔥 Destacadas ahora", "Lo mejor de la temporada para tu live.", tmp, "fila"));
   }
-  casa.append(seccion("llamativas", "✨ Las más llamativas", "Diseños que tu público no va a olvidar.", D.llamativas.map(function (t) { return tarjeta(t); }), "fila"));
+  casa.append(seccion("llamativas", "✨ Las más llamativas", "Diseños que tu público no va a olvidar.", D.llamativas.map(function (t) { return tarjeta(t, null, D.nuevos.indexOf(t) >= 0 ? "Nuevo" : null); }), "fila"));
   var sp = seccion("packs", "📦 Packs", "Varias animaciones que combinan entre sí. También puedes pedirlas por separado.", [], "grupos");
   PACKS.map(function (p) { return p.grupo; }).filter(function (g, n, a) { return a.indexOf(g) === n; }).forEach(function (g) { var b = elem('<div class="grupo"><h3 class="sub">' + (g === "Por color" ? "🎨 Por color" : g === "Para tu live" ? "🎮 Para tu live" : tit(g)) + '</h3><div class="packs"></div></div>'); PACKS.forEach(function (p) { if (p.grupo === g) b.lastChild.append(pack(p)); }); sp.lastChild.append(b); });
   casa.append(sp);
   casa.append(elem('<div class="wrap sep"><h2>Todas las animaciones, por sección</h2><p>Cada una se vende individual.</p></div>'));
-  SEC.forEach(function (s) { var t = Object.keys(DIS).filter(function (k) { return DIS[k][0].cat === s.cat; }); casa.append(seccion(id(s.cat), s.icono + " " + s.cat, s.desc, t.map(function (k) { return tarjeta(k); }), "grid")); });
+  SEC.forEach(function (s) { var t = Object.keys(DIS).filter(function (k) { return DIS[k][0].cat === s.cat; }); casa.append(seccion(id(s.cat), s.icono + " " + s.cat, s.desc, t.map(function (k) { return tarjeta(k, null, D.nuevos.indexOf(k) >= 0 ? "Nuevo" : null); }), "grid")); });
 
   /* Accesos con portada */
   [{ h: "packs", t: "Packs", i: "📦", f: TEMP[0] === "Navidad" ? "NV-11" : "AN-07" }].concat(SEC.map(function (s) { return { h: id(s.cat), t: s.cat, i: s.icono, f: ITEMS.find(function (x) { return x.cat === s.cat; }).codigo }; })).forEach(function (x) { $("accesos").append(elem('<a href="#' + x.h + '"><img src="' + foto(x.f) + '" alt="" width="540" height="960"><span>' + x.i + " " + x.t + "</span></a>")); });
