@@ -776,57 +776,63 @@ window.CATALOGO = {
   },
   {
    "codigo": "IN-01",
-   "cat": "Inca",
+   "cat": "Culturas",
    "titulo": "Guantes del guerrero inca",
    "estilo": "Dorado",
    "clave": "dorado",
    "nombre": false,
-   "nota": ""
+   "nota": "",
+   "cultura": "Inca"
   },
   {
    "codigo": "IN-02",
-   "cat": "Inca",
+   "cat": "Culturas",
    "titulo": "x2 de los pumas",
    "estilo": "Dorado",
    "clave": "dorado",
    "nombre": false,
-   "nota": ""
+   "nota": "",
+   "cultura": "Inca"
   },
   {
    "codigo": "IN-03",
-   "cat": "Inca",
+   "cat": "Culturas",
    "titulo": "x3 cóndor, puma y serpiente",
    "estilo": "Dorado",
    "clave": "dorado",
    "nombre": false,
-   "nota": ""
+   "nota": "",
+   "cultura": "Inca"
   },
   {
    "codigo": "IN-04",
-   "cat": "Inca",
+   "cat": "Culturas",
    "titulo": "Tap tap del chasqui",
    "estilo": "Dorado",
    "clave": "dorado",
    "nombre": false,
-   "nota": ""
+   "nota": "",
+   "cultura": "Inca"
   },
   {
    "codigo": "IN-05",
-   "cat": "Inca",
+   "cat": "Culturas",
    "titulo": "Gracias de la ñusta",
    "estilo": "Dorado",
    "clave": "dorado",
    "nombre": false,
-   "nota": ""
+   "nota": "",
+   "cultura": "Inca"
   },
   {
    "codigo": "IN-06",
-   "cat": "Inca",
+   "cat": "Culturas",
    "titulo": "MVP del Inca",
    "estilo": "Dorado",
    "clave": "dorado",
    "nombre": false,
-   "nota": ""
+   "nota": "",
+   "cultura": "Inca"
   }
  ],
  "disenos": {
@@ -981,9 +987,9 @@ window.CATALOGO = {
  },
  "secciones": [
   {
-   "cat": "Inca",
-   "icono": "☀️",
-   "desc": "Guerreros, animales sagrados y oro: la cultura inca en tu live."
+   "cat": "Culturas",
+   "icono": "🌎",
+   "desc": "Guerreros, animales sagrados y tesoros de las grandes culturas del mundo."
   },
   {
    "cat": "Bienvenida",
@@ -1294,7 +1300,7 @@ window.CATALOGO = {
   {
    "codigo": "PK-22",
    "titulo": "Pack Inca",
-   "grupo": "Inca",
+   "grupo": "Culturas",
    "clave": "dorado",
    "items": [
     "IN-06",

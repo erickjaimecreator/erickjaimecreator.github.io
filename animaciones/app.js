@@ -9,7 +9,7 @@
   /* Temporada (hora de Perú): hasta el 25 dic Navidad va primero; del 26 dic al 6 ene, Año Nuevo; después, el orden normal. ?fecha=2026-12-27 sirve para probar. */
   var m = /[?&]fecha=(\d{4}-\d\d-\d\d)/.exec(location.search), hoy = m ? m[1] : new Date(Date.now() - 5 * 36e5).toISOString().slice(0, 10), md = hoy.slice(5);
   var TEMP = md >= "11-15" && md <= "12-25" ? ["Navidad", "Año Nuevo"] : md >= "12-26" || md <= "01-06" ? ["Año Nuevo"] : [];
-  var peso = function (c) { var k = TEMP.indexOf(c); return k >= 0 ? k : c === "Navidad" || c === "Año Nuevo" ? 99 : 50; };
+  var peso = function (c) { var k = TEMP.indexOf(c); return k >= 0 ? k : c === "Navidad" || c === "Año Nuevo" ? 99 : c === "Culturas" ? 40 : 50; };
   var ordena = function (l, f) { return l.map(function (x, n) { return [peso(f(x)), n, x]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; }); };
   var SEC = ordena(D.secciones, function (s) { return s.cat; }), PACKS = ordena(D.packs, function (p) { return p.grupo; });
 
@@ -65,7 +65,7 @@
     var l = DIS[i.titulo], d = D.disenos[i.titulo], sec = D.secciones.find(function (s) { return s.cat === i.cat; });
     lista = p ? p.items : l.map(function (x) { return x.codigo; });
     vid.poster = foto(i.codigo); vid.src = "muestras/" + i.codigo + ".mp4"; vid.setAttribute("aria-label", "Video de " + i.titulo);
-    $("fsec").textContent = p ? p.codigo + " · " + p.titulo : sec.icono + " " + i.cat; $("ftit").textContent = i.titulo; $("fcod").textContent = i.codigo; $("fdesc").textContent = d.desc + (i.nota ? " " + i.nota + "." : "");
+    $("fsec").textContent = p ? p.codigo + " · " + p.titulo : sec.icono + " " + i.cat + (i.cultura ? " · " + i.cultura : ""); $("ftit").textContent = i.titulo; $("fcod").textContent = i.codigo; $("fdesc").textContent = d.desc + (i.nota ? " " + i.nota + "." : "");
     $("fcol").innerHTML = p ? p.items.map(function (x) { return '<button type="button" class="mini" data-v="' + x + '" aria-pressed="' + (x === i.codigo) + '" aria-label="' + POR_COD[x].titulo + '"><img src="' + foto(x) + '" alt="" width="54" height="96"></button>'; }).join("") : puntos(l, i.codigo);
     $("fcolt").textContent = p ? "En este pack" : l.length > 1 ? "Color: " + i.estilo : "Color";
     $("finc").innerHTML = ["Video sin fondo, en alta calidad (1080×1920, 60 fps)" , "Dura " + String(d.seg).replace(".", ",") + " segundos, con sonido", i.nombre ? "Lleva el nombre que me indiques" : "Lista para usar: no necesita nombre", "Video que te enseña a ponerla en TikTok LIVE Studio"].map(function (x) { return "<li>" + x + "</li>"; }).join("");
@@ -111,7 +111,7 @@
     var t = plano($("q").value).trim(), cod = t.replace(/[^a-z0-9]/g, "").toUpperCase().replace(/^([A-Z]{2})(\d)$/, "$10$2"), hay = t || color >= 0, r = $("rgrid"); $("casa").hidden = !!hay; $("res").hidden = !hay; $("accesos").hidden = !!hay; $("limpiar").hidden = !hay; if (!hay) return;
     var esCod = /^[A-Z]{2}\d{0,2}$/.test(cod) && Object.keys(POR_COD).some(function (c) { return c.replace("-", "").indexOf(cod) === 0; });
     var cas = function (c, texto) { return esCod ? c.replace("-", "").indexOf(cod) === 0 : t.split(/\s+/).every(function (w) { return plano(texto).indexOf(w) >= 0; }); };
-    var ks = color >= 0 ? FILTROS[color][1] : null, its = ordena(ITEMS, function (i) { return i.cat; }).filter(function (i) { return (!ks || ks.indexOf(i.clave) >= 0) && (!t || cas(i.codigo, i.titulo + " " + i.cat + " " + i.estilo + " " + D.disenos[i.titulo].desc)); }), pks = PACKS.filter(function (p) { return (!ks || ks.indexOf(p.clave) >= 0) && (!t || cas(p.codigo, p.titulo)); });
+    var ks = color >= 0 ? FILTROS[color][1] : null, its = ordena(ITEMS, function (i) { return i.cat; }).filter(function (i) { return (!ks || ks.indexOf(i.clave) >= 0) && (!t || cas(i.codigo, i.titulo + " " + i.cat + " " + (i.cultura || "") + " " + i.estilo + " " + D.disenos[i.titulo].desc)); }), pks = PACKS.filter(function (p) { return (!ks || ks.indexOf(p.clave) >= 0) && (!t || cas(p.codigo, p.titulo)); });
     r.textContent = ""; its.forEach(function (i) { r.append(tarjeta(i.titulo, i.codigo)); }); $("rpacks").textContent = ""; pks.forEach(function (p) { $("rpacks").append(pack(p)); });
     var n = its.length, np = pks.length; $("cuenta").textContent = n || np ? [n ? n + (n === 1 ? " animación" : " animaciones") : "", np ? np + (np === 1 ? " pack" : " packs") : ""].filter(Boolean).join(" y ") : "No encontré nada con «" + $("q").value.trim() + "». Revisa el código o pídemela como diseño personalizado.";
   }
