@@ -773,9 +773,87 @@ window.CATALOGO = {
    "clave": "rosa",
    "nombre": false,
    "nota": ""
+  },
+  {
+   "codigo": "IN-01",
+   "cat": "Inca",
+   "titulo": "Guantes del guerrero inca",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "IN-02",
+   "cat": "Inca",
+   "titulo": "x2 de los pumas",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "IN-03",
+   "cat": "Inca",
+   "titulo": "x3 cóndor, puma y serpiente",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "IN-04",
+   "cat": "Inca",
+   "titulo": "Tap tap del chasqui",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "IN-05",
+   "cat": "Inca",
+   "titulo": "Gracias de la ñusta",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
+  },
+  {
+   "codigo": "IN-06",
+   "cat": "Inca",
+   "titulo": "MVP del Inca",
+   "estilo": "Dorado",
+   "clave": "dorado",
+   "nombre": false,
+   "nota": ""
   }
  ],
  "disenos": {
+  "Guantes del guerrero inca": {
+   "desc": "Un guerrero inca lanza golpes de oro y ruge: ¡guantes activados!",
+   "seg": 7.8
+  },
+  "x2 de los pumas": {
+   "desc": "Dos pumas dan zarpazos y rugen juntos: ¡doble puntaje!",
+   "seg": 7.3
+  },
+  "x3 cóndor, puma y serpiente": {
+   "desc": "Los tres animales sagrados de los incas atacan por turno: ¡triple puntaje!",
+   "seg": 7.9
+  },
+  "Tap tap del chasqui": {
+   "desc": "El mensajero inca toca la pantalla, sopla su caracola y vuelan corazones.",
+   "seg": 7.7
+  },
+  "Gracias de la ñusta": {
+   "desc": "La princesa inca abre un cofre con monedas, corazones y cantutas para agradecer el regalo.",
+   "seg": 7.8
+  },
+  "MVP del Inca": {
+   "desc": "El Inca golpea su cetro tres veces y caen las letras M, V y P.",
+   "seg": 7.9
+  },
   "Letrero neón": {
    "desc": "Un letrero colgante que parpadea y se enciende para saludar a tu gente.",
    "seg": 5.5
@@ -902,6 +980,11 @@ window.CATALOGO = {
   }
  },
  "secciones": [
+  {
+   "cat": "Inca",
+   "icono": "☀️",
+   "desc": "Guerreros, animales sagrados y oro: la cultura inca en tu live."
+  },
   {
    "cat": "Bienvenida",
    "icono": "👋",
@@ -1207,6 +1290,20 @@ window.CATALOGO = {
     "PT-20",
     "PT-25"
    ]
+  },
+  {
+   "codigo": "PK-22",
+   "titulo": "Pack Inca",
+   "grupo": "Inca",
+   "clave": "dorado",
+   "items": [
+    "IN-06",
+    "IN-03",
+    "IN-01",
+    "IN-02",
+    "IN-04",
+    "IN-05"
+   ]
   }
  ],
  "temporada": {
@@ -1224,6 +1321,9 @@ window.CATALOGO = {
   ]
  },
  "llamativas": [
+  "MVP del Inca",
+  "x3 cóndor, puma y serpiente",
+  "x2 de los pumas",
   "Potenciador x5",
   "Caja de regalo activada",
   "Estrella que saluda",
@@ -1236,6 +1336,12 @@ window.CATALOGO = {
   "Batalla oficial"
  ],
  "nuevos": [
+  "Guantes del guerrero inca",
+  "x2 de los pumas",
+  "x3 cóndor, puma y serpiente",
+  "Tap tap del chasqui",
+  "Gracias de la ñusta",
+  "MVP del Inca",
   "Potenciador x2",
   "Potenciador x3",
   "Potenciador x4",
