@@ -288,6 +288,27 @@
     "</section>";
   }
 
+  /* ---------- Mi tienda ---------- */
+  function renderStore() {
+    var T = D.store, p = D.person;
+    if (!T) return "";
+    return '<section class="store" id="tienda" aria-labelledby="store-title">' +
+      '<div class="wrap store-grid">' +
+        '<div class="store-copy reveal">' +
+          '<p class="eyebrow">Mi tienda</p>' +
+          '<h2 id="store-title">' + esc(T.title) + "</h2>" +
+          "<p>" + esc(T.intro) + "</p>" +
+          '<h3>' + esc(T.listTitle) + '</h3><ul class="store-list">' + T.list.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul>" +
+          '<div class="btn-row">' +
+            '<a class="btn btn-primary btn-md" href="' + esc(T.url) + '" target="_blank" rel="noopener noreferrer">' + ICONS.open + "<span>Visitar mi tienda</span>" + '<span class="sr-only"> (se abre en otra pestaña)</span></a>' +
+            '<a class="btn btn-outline btn-md" href="' + esc(p.tiktokUrl) + '" target="_blank" rel="noopener noreferrer">' + ICONS.tiktok + "<span>Sígueme en TikTok</span>" + '<span class="sr-only"> (se abre en otra pestaña)</span></a>' +
+          "</div>" +
+        "</div>" +
+        '<a class="store-img reveal" href="' + esc(T.url) + '" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img src="' + esc(T.img) + '" alt="' + esc(T.imgAlt) + '" width="1200" height="630" loading="lazy"></a>' +
+      "</div>" +
+    "</section>";
+  }
+
   /* ---------- Animaciones para TikTok LIVE ---------- */
   function renderLives() {
     var L = D.lives;
@@ -405,6 +426,8 @@
         '<div class="contact-actions">' +
           '<a class="btn btn-primary btn-lg" href="' + esc(p.whatsappUrl) + '" target="_blank" rel="noopener noreferrer">' + ICONS.whatsapp + "<span>WhatsApp " + esc(p.whatsappLabel) + '</span><span class="sr-only"> (se abre en otra pestaña)</span></a>' +
           '<a class="btn btn-outline btn-lg" href="mailto:' + esc(p.email) + '">' + ICONS.mail + "<span>" + esc(p.email) + "</span></a>" +
+          '<a class="btn btn-outline btn-lg" href="' + esc(p.tiktokUrl) + '" target="_blank" rel="noopener noreferrer">' + ICONS.tiktok + "<span>TikTok " + esc(p.tiktokLabel) + "</span>" + '<span class="sr-only"> (se abre en otra pestaña)</span></a>' +
+          '<a class="btn btn-outline btn-lg" href="' + esc(D.store.url) + '" target="_blank" rel="noopener noreferrer">' + ICONS.open + "<span>Mi tienda</span>" + '<span class="sr-only"> (se abre en otra pestaña)</span></a>' +
           '<a class="btn btn-outline btn-lg" href="' + esc(p.cv) + '" download="' + esc(p.cvDownloadName) + '">' + ICONS.download + "<span>Descargar CV (PDF)</span></a>" +
         "</div>" +
         '<p class="contact-loc">' + esc(p.location) + "</p>" +
@@ -419,11 +442,11 @@
     document.getElementById("footer").innerHTML =
       "<p>© " + new Date().getFullYear() + " " + esc(D.person.name) + " · " + esc(D.person.location) + "</p>" +
       '<p class="muted">' + D.projects.map(function (pr) { return esc(pr.name); }).join(", ").replace(/, ([^,]*)$/, " y $1") + " son proyectos personales que utilizan material de terceros; los derechos de personajes y viñetas pertenecen a sus autores. NOVA Audio y Renueva Hogar son marcas ficticias, y los negocios de las demos web también son ficticios.</p>" +
-      '<p><a href="#inicio">Volver arriba</a></p>';
+      '<p><a href="' + esc(D.store.url) + '" target="_blank" rel="noopener noreferrer">Mi tienda</a> · <a href="' + esc(D.person.tiktokUrl) + '" target="_blank" rel="noopener noreferrer">TikTok ' + esc(D.person.tiktokLabel) + '</a> · <a href="#inicio">Volver arriba</a></p>';
   }
 
   /* ---------- montaje ---------- */
-  main.innerHTML = renderHero() + D.projects.map(renderProject).join("") + renderDesigns() + renderWeb() + renderLives() + renderAds() + renderStrengths() + renderAbout() + renderProcess() + renderTools() + renderContact();
+  main.innerHTML = renderHero() + renderStore() + D.projects.map(renderProject).join("") + renderDesigns() + renderWeb() + renderLives() + renderAds() + renderStrengths() + renderAbout() + renderProcess() + renderTools() + renderContact();
   renderNav();
 
   /* ---------- comportamiento ---------- */

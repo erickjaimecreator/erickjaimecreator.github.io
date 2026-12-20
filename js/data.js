@@ -18,6 +18,8 @@ window.PORTFOLIO = {
     email: "erickaldojaime@gmail.com",
     whatsappLabel: "+51 926 238 603",
     whatsappUrl: "https://wa.me/51926238603",
+    tiktokLabel: "@erickjaime.creativo",
+    tiktokUrl: "https://www.tiktok.com/@erickjaime.creativo",
     cv: "assets/docs/CV_Erick_Jaime.pdf",
     cvDownloadName: "CV_Erick_Jaime.pdf",
     photo: "assets/img/erick-jaime.webp",
@@ -31,6 +33,17 @@ window.PORTFOLIO = {
     { value: "9:16 y 16:9", label: "shorts y videos largos" },
     { value: "241 mil", label: "vistas en 28 días (Full Show TV, según YouTube Studio, dic. 2026)", wide: true }
   ],
+
+  /* Mi tienda (sección #tienda) */
+  store: {
+    title: "Todo lo que vendo, en un solo lugar",
+    intro: "En mi tienda ves cada servicio funcionando, con ejemplos, precios y cómo pedirlo. Tengo opciones para negocios, emprendedores y streamers.",
+    url: "https://tienda.erickjaime.workers.dev",
+    img: "assets/img/tienda.webp",
+    imgAlt: "Muestras de la tienda: animaciones para TikTok LIVE y diseño para negocios, con un flyer, una carta digital y un polo.",
+    listTitle: "Qué encuentras",
+    list: ["Flyers", "Fotos de producto con IA", "Reels y anuncios", "Cartas digitales con QR", "Tiendas web", "Invitaciones digitales", "Polos y etiquetas", "Automatización con IA", "Animaciones para TikTok LIVE"]
+  },
 
   projects: [
     {
@@ -683,6 +696,7 @@ window.PORTFOLIO = {
   choose: {
     title: "¿Qué quieres ver?",
     items: [
+      { href: "#tienda", title: "Mi tienda de servicios", desc: "Todo lo que vendo, con ejemplos y precios.", img: "assets/img/logo.svg", theme: "store" },
       { href: "#publicidad", title: "Reels y anuncios publicitarios", desc: "Videos que venden tu producto o servicio.", img: "assets/img/elige-reels.webp", theme: "reels" },
       { href: "#web", title: "Páginas web para negocios", desc: "Cartas QR, catálogos e invitaciones. Pruébalas.", img: "assets/img/elige-web.webp", theme: "web" },
       { href: "#disenos", title: "Diseños, polos y etiquetas", desc: "Flyers, imprenta, ropa y empaques.", img: "assets/disenos/flyer-servicios-ia-sm.webp", theme: "design" },
@@ -692,6 +706,7 @@ window.PORTFOLIO = {
   },
 
   nav: [
+    { label: "Tienda", href: "#tienda" },
     { label: "Proyectos", href: "#proyectos" },
     { label: "Diseños y webs", href: "#disenos" },
     { label: "Lives", href: "#lives" },
