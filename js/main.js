@@ -30,7 +30,7 @@
     prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
   };
-  function waLink(msg) { return D.person.whatsappUrl + "?text=" + encodeURIComponent(msg); }
+  function waLink(msg) { return D.person.whatsappUrl; }
   function waButton(msg, label, srExtra, cls) {
     return '<a class="btn btn-wa ' + (cls || "btn-sm") + '" href="' + esc(waLink(msg)) + '" target="_blank" rel="noopener noreferrer">' +
       ICONS.whatsapp + "<span>" + esc(label) + "</span>" +
@@ -424,7 +424,7 @@
         '<h2 id="contact-title">¿Tienes un proyecto en mente?</h2>' +
         "<p>Escríbeme por WhatsApp o por correo. Estoy disponible para empleos y proyectos de creación de contenido, edición de video, diseño de flyers y piezas para redes, páginas web para negocios, animaciones para lives, automatización con IA, manejo de redes sociales y presentación frente a cámara.</p>" +
         '<div class="contact-actions">' +
-          '<a class="btn btn-primary btn-lg" href="' + esc(p.whatsappUrl) + '" target="_blank" rel="noopener noreferrer">' + ICONS.whatsapp + "<span>WhatsApp " + esc(p.whatsappLabel) + '</span><span class="sr-only"> (se abre en otra pestaña)</span></a>' +
+          '<a class="btn btn-primary btn-lg" href="' + esc(p.whatsappUrl) + '" target="_blank" rel="noopener noreferrer">' + ICONS.whatsapp + "<span>WhatsApp</span>" + '<span class="sr-only"> (se abre en otra pestaña)</span></a>' +
           '<a class="btn btn-outline btn-lg" href="mailto:' + esc(p.email) + '">' + ICONS.mail + "<span>" + esc(p.email) + "</span></a>" +
           '<a class="btn btn-outline btn-lg" href="' + esc(p.tiktokUrl) + '" target="_blank" rel="noopener noreferrer">' + ICONS.tiktok + "<span>TikTok " + esc(p.tiktokLabel) + "</span>" + '<span class="sr-only"> (se abre en otra pestaña)</span></a>' +
           '<a class="btn btn-outline btn-lg" href="' + esc(D.store.url) + '" target="_blank" rel="noopener noreferrer">' + ICONS.open + "<span>Mi tienda</span>" + '<span class="sr-only"> (se abre en otra pestaña)</span></a>' +

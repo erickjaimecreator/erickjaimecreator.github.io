@@ -14,10 +14,10 @@ window.PORTFOLIO = {
     subtitle: "Videos cortos y largos para YouTube, TikTok y Facebook, producidos con inteligencia artificial",
     location: "Lima, Perú",
     intro:
-      "Dirijo cinco canales propios en español latino sobre cómics, manga, anime y cultura geek. Escribo el guion, edito con herramientas de IA a nivel profesional, sincronizo voz y subtítulos, diseño la identidad de cada canal y gestiono su publicación en redes. También puedo salir frente a cámara con mi rostro real.",
+      "Dirijo tres canales propios en español latino sobre cómics, manga, anime y cultura geek. Escribo el guion, edito con herramientas de IA a nivel profesional, sincronizo voz y subtítulos, diseño la identidad de cada canal y gestiono su publicación en redes. También puedo salir frente a cámara con mi rostro real.",
     email: "erickaldojaime@gmail.com",
-    whatsappLabel: "+51 926 238 603",
-    whatsappUrl: "https://wa.me/51926238603",
+    whatsappLabel: "",
+    whatsappUrl: "https://wa.me/message/2XZXFUOCN2EAD1",
     tiktokLabel: "@erickjaime.creativo",
     tiktokUrl: "https://www.tiktok.com/@erickjaime.creativo",
     cv: "assets/docs/CV_Erick_Jaime.pdf",
@@ -28,7 +28,7 @@ window.PORTFOLIO = {
 
   /* Cifras del inicio (contadores de YouTube y YouTube Studio, diciembre de 2026). */
   stats: [
-    { value: "5", label: "canales propios" },
+    { value: "3", label: "canales propios" },
     { value: "+130", label: "videos publicados en YouTube" },
     { value: "9:16 y 16:9", label: "shorts y videos largos" },
     { value: "241 mil", label: "vistas en 28 días (Full Show TV, según YouTube Studio, dic. 2026)", wide: true }
@@ -83,85 +83,6 @@ window.PORTFOLIO = {
       ]
     },
     {
-      id: "dark-comic-stories",
-      theme: "dcs",
-      name: "Dark Comic Stories",
-      logo: "assets/logos/darkcomicstories.webp",
-      logoAlt: "Logotipo de Dark Comic Stories: la palabra DARK en rojo sobre fondo negro",
-      kicker: "Cómics de terror · Español latino",
-      tagline: "Las historias más oscuras del cómic, narradas en shorts.",
-      about:
-        "Shorts verticales de terror basados en cómics: DCeased, 30 Días de Noche y Batman: El Espejo Negro. Cada video tiene un gancho inicial, narración con tono de suspenso, viñetas a pantalla completa, música y efectos de sonido, y una placa final con la marca del canal.",
-      audience:
-        "Lectores de cómics y fans del terror que consumen historias cortas en YouTube Shorts y TikTok.",
-      role: [
-        "Identidad del canal: logo, foto de perfil y placa final.",
-        "Guion con gancho de apertura y narración de suspenso.",
-        "Voz generada por IA y diccionario de pronunciación propio.",
-        "Montaje vertical con viñetas, música y efectos de sonido.",
-        "Subtítulos sincronizados palabra a palabra.",
-        "Publicación en YouTube y TikTok."
-      ],
-      note:
-        "Proyecto personal. Los personajes y las viñetas pertenecen a sus autores y editoriales; no son ilustraciones propias.",
-      social: {
-        youtube: "https://www.youtube.com/@DarkComicStories1001",
-        tiktok: "https://www.tiktok.com/@geonvix?lang=es" // actualizar cuando cambie el usuario
-      },
-      videos: [
-        {
-          title: "DCeased: ni Batman pudo escapar",
-          desc: "Bastó con mirar una pantalla para que el mundo se convirtiera en monstruo.",
-          src: "assets/video/dcs-dceased001.mp4",
-          poster: "assets/posters/dcs-dceased001.webp",
-          duration: "2:49"
-        },
-        {
-          title: "Batman: El Espejo Negro",
-          desc: "Un niño de doce años entra a una piscina y sale convertido en un monstruo.",
-          src: "assets/video/dcs-batman011.mp4",
-          poster: "assets/posters/dcs-batman011.webp",
-          duration: "2:03"
-        }
-      ]
-    },
-    {
-      id: "comic-story-show",
-      theme: "cso",
-      name: "Comic Story Show",
-      logo: "assets/logos/comicstoryshow.webp",
-      logoAlt: "Logotipo de Comic Story Show: letras de cómic sobre un libro abierto con estrellas",
-      kicker: "Cómics de Marvel · Español latino",
-      tagline: "Sagas completas del cómic, número a número.",
-      about:
-        "Shorts verticales que narran sagas de cómics en orden, número a número. La serie actual sigue Infamous Iron Man, con Doctor Doom como protagonista. Cada video tiene su narración, sus subtítulos y un texto de publicación con hashtags.",
-      audience:
-        "Fans de Marvel y de los cómics que quieren seguir una saga completa en capítulos cortos desde el móvil.",
-      role: [
-        "Lectura del cómic y selección de las viñetas clave.",
-        "Guion de la narración en español latino.",
-        "Narración con voz generada por IA.",
-        "Montaje vertical, rótulos y subtítulos sincronizados.",
-        "Títulos, descripciones y hashtags para cada plataforma.",
-        "Publicación en YouTube y TikTok."
-      ],
-      note:
-        "Proyecto personal. Los personajes y las viñetas pertenecen a sus autores y editoriales; no son ilustraciones propias.",
-      social: {
-        youtube: "https://www.youtube.com/@comicstoryshow1",
-        tiktok: "https://www.tiktok.com/@hellogoodfriend12" // actualizar cuando cambie el usuario
-      },
-      videos: [
-        {
-          title: "La Mole caza a Doctor Doom",
-          desc: "Infamous Iron Man #2: Ben Grimm busca a Doom mientras él estrena su nueva armadura.",
-          src: "assets/video/cso-iim024.mp4",
-          poster: "assets/posters/cso-iim024.webp",
-          duration: "2:50"
-        }
-      ]
-    },
-    {
       id: "full-show-tv",
       theme: "fst",
       name: "Full Show TV",
@@ -170,7 +91,7 @@ window.PORTFOLIO = {
       kicker: "Manga narrado · Español",
       tagline: "Las grandes peleas del manga, contadas viñeta a viñeta.",
       about:
-        "Resúmenes narrados de manga en formato vertical. Cada video recorre las viñetas originales de un capítulo con voz en off, subtítulos y movimientos de cámara para seguir la acción como si fuera un episodio. Las muestras actuales se centran en Dragon Ball Z. Es el canal con más publicaciones: casi 100 videos y más de 600 suscriptores.",
+        "Resúmenes narrados de manga en formato vertical. Cada video recorre las viñetas originales de un capítulo con voz en off, subtítulos y movimientos de cámara para seguir la acción como si fuera un episodio. Las muestras actuales se centran en Dragon Ball Z. Es el canal con más publicaciones: más de 120 videos y más de 700 suscriptores.",
       audience:
         "Público hispanohablante que sigue el anime y el manga, y que quiere revivir o descubrir momentos clave en uno o dos minutos desde el móvil.",
       role: [
@@ -228,7 +149,6 @@ window.PORTFOLIO = {
       note:
         "Proyecto personal. Los personajes y las viñetas pertenecen a sus autores y editoriales; no son ilustraciones propias.",
       social: {
-        youtube: "https://www.youtube.com/@mangaverse16",
         facebook: "https://www.facebook.com/mangaverse1",
         tiktok: "https://www.tiktok.com/@thecatrockoff" // actualizar cuando cambie el usuario
       },
@@ -623,11 +543,11 @@ window.PORTFOLIO = {
 
   about: {
     paragraphs: [
-      "Soy Erick Jaime, vivo en Lima y produzco contenido audiovisual con herramientas de inteligencia artificial. Me interesa todo el proceso: encontrar el tema, ordenarlo en un guion claro y llevarlo a un video que se entienda desde el primer segundo. Hoy dirijo cinco canales propios y puedo aparecer frente a cámara cuando el proyecto lo necesita.",
+      "Soy Erick Jaime, vivo en Lima y produzco contenido audiovisual con herramientas de inteligencia artificial. Me interesa todo el proceso: encontrar el tema, ordenarlo en un guion claro y llevarlo a un video que se entienda desde el primer segundo. Hoy dirijo tres canales propios y puedo aparecer frente a cámara cuando el proyecto lo necesita.",
       "Vengo de la atención al cliente y las ventas. Esa experiencia me enseñó a escuchar qué necesita la otra persona, a comunicar con claridad y a trabajar con procedimientos y plazos. Hoy la aplico a la creación de contenido: pienso en quién va a ver el video y en qué debe llevarse."
     ],
     experience: [
-      { org: "Creador de contenido independiente", role: "Fandomia TV, Dark Comic Stories, Comic Story Show, Full Show TV y MangaVerse", years: "2025–hoy" },
+      { org: "Creador de contenido independiente", role: "Fandomia TV, Full Show TV y MangaVerse", years: "2025–hoy" },
       { org: "PIA Home", role: "Asesor de ventas", years: "2025–2026" },
       { org: "Cablevisión Perú", role: "Asesor de atención al cliente y ventas", years: "2024–2025" },
       { org: "Banco de Crédito del Perú (BCP)", role: "Auxiliar de recuento", years: "2022–2024" }
@@ -700,7 +620,7 @@ window.PORTFOLIO = {
       { href: "#publicidad", title: "Reels y anuncios publicitarios", desc: "Videos que venden tu producto o servicio.", img: "assets/img/elige-reels.webp", theme: "reels" },
       { href: "#web", title: "Páginas web para negocios", desc: "Cartas QR, catálogos e invitaciones. Pruébalas.", img: "assets/img/elige-web.webp", theme: "web" },
       { href: "#disenos", title: "Diseños, polos y etiquetas", desc: "Flyers, imprenta, ropa y empaques.", img: "assets/disenos/flyer-servicios-ia-sm.webp", theme: "design" },
-      { href: "#proyectos", title: "Mis canales y contenido audiovisual", desc: "5 canales propios y más de 130 videos.", logos: ["assets/logos/fullshowtv.webp", "assets/logos/mangaverse.webp", "assets/logos/fandomiatv.webp"], theme: "channels" },
+      { href: "#proyectos", title: "Mis canales y contenido audiovisual", desc: "3 canales propios y más de 130 videos.", logos: ["assets/logos/fullshowtv.webp", "assets/logos/mangaverse.webp", "assets/logos/fandomiatv.webp"], theme: "channels" },
       { href: "#lives", title: "Animaciones para TikTok LIVE", desc: "Con tu nombre y sin fondo, para tus batallas.", img: "assets/posters/live-quiereme.webp", theme: "lives" }
     ]
   },
