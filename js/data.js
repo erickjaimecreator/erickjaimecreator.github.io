@@ -548,7 +548,6 @@ window.PORTFOLIO = {
     ],
     experience: [
       { org: "Creador de contenido independiente", role: "Fandomia TV, Full Show TV y MangaVerse", years: "2025–hoy" },
-      { org: "PIA Home", role: "Asesor de ventas", years: "2025–2026" },
       { org: "Cablevisión Perú", role: "Asesor de atención al cliente y ventas", years: "2024–2025" },
       { org: "Banco de Crédito del Perú (BCP)", role: "Auxiliar de recuento", years: "2022–2024" }
     ],
