@@ -309,6 +309,39 @@
     "</section>";
   }
 
+  /* ---------- Animación audiovisual con IA ---------- */
+  function renderAiFilm() {
+    var A = D.aiFilm;
+    if (!A) return "";
+    return '<section class="aifilm" id="animacion-ia" aria-labelledby="aifilm-title">' +
+      '<div class="wrap">' +
+        '<div class="process-head reveal">' +
+          '<p class="eyebrow">Cine con IA</p>' +
+          '<h2 id="aifilm-title">' + esc(A.title) + "</h2>" +
+          "<p>" + esc(A.intro) + "</p>" +
+        "</div>" +
+        '<div class="aifilm-main"><div class="carru" id="carru" role="group" aria-label="Animaciones del canal">' + clip(A.videos[0], "h3") +
+            '<button type="button" class="carru-f carru-a" aria-label="Animación anterior">' + ICONS.prev + '</button><button type="button" class="carru-f carru-s" aria-label="Animación siguiente">' + ICONS.next + "</button>" +
+            '<ul class="carru-l">' + A.videos.map(function (v, i) { return '<li><button type="button" data-v="' + i + '"' + (i ? "" : ' aria-current="true"') + '><img src="' + esc(v.thumb) + '" alt="" width="320" height="180" loading="lazy"><span>' + esc(v.tab) + "</span></button></li>"; }).join("") + "</ul></div>" +
+          '<div class="aifilm-info"><h3>' + esc(A.roleTitle) + "</h3><ul>" + A.role.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul>" +
+            "<h3>" + esc(A.toolsTitle) + '</h3><ul class="aifilm-tools">' + A.tools.map(function (t) {
+              return '<li><img src="' + esc(t.logo) + '" alt="" width="52" height="52" loading="lazy"><span><strong>' + esc(t.name) + "</strong>" + esc(t.use) + "</span></li>";
+            }).join("") + "</ul></div>" +
+        "</div>" +
+        '<h3 class="aifilm-sub">' + esc(A.scenesTitle) + '</h3><ul class="aifilm-scenes">' + A.scenes.map(function (it) {
+          var i = gallery.push(it) - 1;
+          return '<li class="reveal"><a class="g-thumb" href="' + esc(it.full) + '" data-g="' + i + '"><img src="' + esc(it.thumb) + '" alt="' + esc(it.alt) + '" width="640" height="360" loading="lazy" decoding="async">' +
+            '<span class="g-zoom" aria-hidden="true">' + ICONS.expand + '</span><span class="sr-only">Ver en grande: ' + esc(it.title) + "</span></a><h4>" + esc(it.title) + "</h4><p>" + esc(it.desc) + "</p></li>";
+        }).join("") + "</ul>" +
+        '<div class="aifilm-order reveal"><h3>' + esc(A.plansTitle) + "</h3><p>" + esc(A.plansIntro) + '</p><ul class="plans">' + A.plans.map(function (pl) {
+          return '<li class="plan"><span class="plan-name">' + esc(pl.name) + '</span><span class="plan-detail">' + esc(pl.detail) + '</span><span class="plan-price"><small>desde</small> ' + esc(pl.price) + '<small class="plan-usd">' + esc(pl.usd) + "</small></span></li>";
+        }).join("") + "</ul>" +
+          '<a class="btn btn-primary btn-md" href="' + esc(A.order) + '" target="_blank" rel="noopener noreferrer">' + ICONS.open + '<span>Pedir mi intro</span><span class="sr-only"> (se abre en otra pestaña)</span></a>' +
+          '<p class="aifilm-note">' + esc(A.note) + "</p></div>" +
+      "</div>" +
+    "</section>";
+  }
+
   /* ---------- Animaciones para TikTok LIVE ---------- */
   function renderLives() {
     var L = D.lives;
@@ -397,7 +430,7 @@
     var groups = D.tools.map(function (g) {
       var items = g.items.map(function (t) {
         var logos = t.logos.map(function (l) {
-          return '<img src="assets/tools/' + esc(l) + '.svg" alt="" width="40" height="40" loading="lazy">';
+          return '<img' + (/\.png$/.test(l) ? ' class="tool-app"' : "") + ' src="assets/tools/' + esc(l) + (/\.png$/.test(l) ? "" : ".svg") + '" alt="" width="40" height="40" loading="lazy">';
         }).join("");
         return '<li class="tool"><span class="tool-logos' + (t.logos.length > 1 ? " multi" : "") + '" aria-hidden="true">' + logos + "</span>" +
           '<span class="tool-text"><span class="tool-name">' + esc(t.name) + '</span><span class="tool-use">' + esc(t.use) + "</span></span></li>";
@@ -446,7 +479,7 @@
   }
 
   /* ---------- montaje ---------- */
-  main.innerHTML = renderHero() + renderStore() + D.projects.map(renderProject).join("") + renderDesigns() + renderWeb() + renderLives() + renderAds() + renderStrengths() + renderAbout() + renderProcess() + renderTools() + renderContact();
+  main.innerHTML = renderHero() + renderStore() + D.projects.map(renderProject).join("") + renderAiFilm() + renderDesigns() + renderWeb() + renderLives() + renderAds() + renderStrengths() + renderAbout() + renderProcess() + renderTools() + renderContact();
   renderNav();
 
   /* ---------- comportamiento ---------- */
@@ -475,6 +508,25 @@
     if (e.target.tagName !== "VIDEO") return;
     videos.forEach(function (v) { if (v !== e.target && !v.paused) v.pause(); });
   }, true);
+
+  // Carrusel de animaciones con IA: cada una se reproduce sola y al terminar sigue la próxima.
+  var carru = document.getElementById("carru");
+  if (carru) {
+    var cl = D.aiFilm.videos, cv = carru.querySelector("video"), cb = carru.querySelectorAll("[data-v]"), ci = 0;
+    var pon = function (i) {
+      ci = (i + cl.length) % cl.length; var v = cl[ci], tira = carru.querySelector(".carru-l"), b = cb[ci];
+      cv.pause(); cv.poster = cv.dataset.poster = v.poster; cv.src = v.src; cv.setAttribute("aria-label", "Video: " + v.title);
+      carru.querySelector(".clip-meta").textContent = v.duration; carru.querySelector(".clip-title").textContent = v.title; carru.querySelector(".clip-desc").textContent = v.desc;
+      cb.forEach(function (x, k) { if (k === ci) x.setAttribute("aria-current", "true"); else x.removeAttribute("aria-current"); });
+      tira.scrollTo({ left: b.parentElement.offsetLeft - (tira.clientWidth - b.offsetWidth) / 2, behavior: reduceMotion ? "auto" : "smooth" });
+      var p = cv.play(); if (p) p.catch(function () {});
+    };
+    carru.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-v]");
+      if (b) pon(Number(b.dataset.v)); else if (e.target.closest(".carru-a")) pon(ci - 1); else if (e.target.closest(".carru-s")) pon(ci + 1);
+    });
+    cv.addEventListener("ended", function () { if (ci < cl.length - 1) pon(ci + 1); });
+  }
 
   // Visor de diseños: al tocar una miniatura se abre en grande.
   // Sin soporte de <dialog>, el enlace abre la imagen directamente.

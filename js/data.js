@@ -42,7 +42,45 @@ window.PORTFOLIO = {
     img: "assets/img/tienda.webp",
     imgAlt: "Muestras de la tienda: animaciones para TikTok LIVE y diseño para negocios, con un flyer, una carta digital y un polo.",
     listTitle: "Qué encuentras",
-    list: ["Flyers", "Fotos de producto con IA", "Reels y anuncios", "Cartas digitales con QR", "Tiendas web", "Invitaciones digitales", "Polos y etiquetas", "Automatización con IA", "Animaciones para TikTok LIVE"]
+    list: ["Flyers", "Fotos de producto con IA", "Reels y anuncios", "Intros y escenas con IA", "Cartas digitales con QR", "Tiendas web", "Invitaciones digitales", "Polos y etiquetas", "Automatización con IA", "Animaciones para TikTok LIVE"]
+  },
+
+  /* Animación audiovisual con IA. Los precios son los mismos de la tienda (tienda/servicios.html y src/lista-servicios.js) */
+  aiFilm: {
+    title: "Animación audiovisual con inteligencia artificial",
+    intro: "Creo intros y escenas de cine a partir de una idea, un guion y tus propias fotos: ciudades, autos, personajes y ambientes que serían muy caros de grabar.",
+    videos: [
+      { tab: "Intro", title: "Intro para el canal de Kick CATROCK16", desc: "Proyecto propio. Ocho escenas que cambian al ritmo del beat. Música: World War Outerspace, de Audio Hertz.", src: "assets/video/ia-intro-kick.mp4", poster: "assets/posters/ia-intro-kick.webp", thumb: "assets/posters/ia-intro-kick-sm.webp", duration: "0:44", format: "h" },
+      { tab: "Iniciando directo", title: "Pantalla «Iniciando directo»", desc: "Se repite sin cortes mientras llega la gente. Sin sonido.", src: "assets/video/kick-iniciando.mp4", poster: "assets/posters/kick-iniciando.webp", thumb: "assets/posters/kick-iniciando-sm.webp", duration: "0:12", format: "h" },
+      { tab: "Pausa", title: "Pantalla «En pausa»", desc: "Para dejar en el stream mientras vuelves. Se repite sin cortes. Sin sonido.", src: "assets/video/kick-pausa.mp4", poster: "assets/posters/kick-pausa.webp", thumb: "assets/posters/kick-pausa-sm.webp", duration: "0:12", format: "h" },
+      { tab: "Finalizando", title: "Pantalla «Finalizando directo»", desc: "Para despedir el stream con el mismo estilo. Se repite sin cortes. Sin sonido.", src: "assets/video/kick-finalizando.mp4", poster: "assets/posters/kick-finalizando.webp", thumb: "assets/posters/kick-finalizando-sm.webp", duration: "0:12", format: "h" },
+      { tab: "Alertas", title: "Alertas del canal", desc: "Seguidor, suscriptor, suscripción regalada y renovación. Aparecen sobre el juego, sin fondo.", src: "assets/video/kick-alertas.mp4", poster: "assets/posters/kick-alertas.webp", thumb: "assets/posters/kick-alertas-sm.webp", duration: "0:20", format: "h" }
+    ],
+    roleTitle: "Qué hice",
+    role: ["Idea, guion y estilo visual", "Imágenes y movimiento de las escenas con Google Flow", "Billete, pantallas y alertas animadas en código", "Montaje, uniones, color y sonido al ritmo de la música"],
+    toolsTitle: "Con qué trabajo",
+    tools: [
+      { name: "Google Flow", use: "Imágenes y escenas de video con IA.", logo: "assets/tools/google-flow.png" },
+      { name: "Google Flow Music", use: "Música independiente, creada desde cero para cada proyecto.", logo: "assets/tools/google-music.png" }
+    ],
+    scenesTitle: "Las escenas de la intro, una por una",
+    scenes: [
+      { title: "La ciudad de noche", desc: "Vista de drone sobre una ciudad de lujo con luces de neón verde.", alt: "Ciudad futurista de noche, bajo una luna verde, con una avenida mojada y edificios con neón", thumb: "assets/ia/escena-1-sm.webp", full: "assets/ia/escena-1.webp", width: 1280, height: 720, wa: "" },
+      { title: "El auto avanza", desc: "Un auto negro cruza la ciudad mientras vuelan billetes.", alt: "Auto negro de lujo en una avenida mojada con reflejos verdes", thumb: "assets/ia/escena-2-sm.webp", full: "assets/ia/escena-2.webp", width: 1280, height: 720, wa: "" },
+      { title: "La llegada", desc: "El auto se estaciona frente a la entrada.", alt: "Auto negro estacionado frente a un edificio moderno con neón verde", thumb: "assets/ia/escena-3-sm.webp", full: "assets/ia/escena-3.webp", width: 1280, height: 720, wa: "" },
+      { title: "Aparece el protagonista", desc: "Se convirtió una foto real en un personaje dentro de la escena.", alt: "Persona con lentes negros y polo oscuro bajando de un auto negro", thumb: "assets/ia/escena-4-sm.webp", full: "assets/ia/escena-4.webp", width: 1280, height: 720, wa: "" },
+      { title: "El cambio de vestuario", desc: "La misma escena, con otra ropa y una máscara.", alt: "Persona con máscara blanca de zorro y kimono estampado junto a un auto negro", thumb: "assets/ia/escena-5-sm.webp", full: "assets/ia/escena-5.webp", width: 1280, height: 720, wa: "" },
+      { title: "La entrada", desc: "Todos los personajes entran juntos: es el cierre de la intro.", alt: "Grupo de personas elegantes entrando a un edificio moderno con neón verde", thumb: "assets/ia/escena-6-sm.webp", full: "assets/ia/escena-6.webp", width: 1280, height: 720, wa: "" }
+    ],
+    plansTitle: "Pide la tuya",
+    plansIntro: "Cada pedido es personalizado: me cuentas tu idea y te confirmo el precio final antes de empezar.",
+    plans: [
+      { name: "Una escena", detail: "Hasta 8 segundos", price: "S/ 80", usd: "US$ 30" },
+      { name: "Intro corta", detail: "3 escenas, hasta 25 segundos", price: "S/ 180", usd: "US$ 70" },
+      { name: "Intro completa", detail: "6 escenas, hasta 45 segundos", price: "S/ 320", usd: "US$ 120" }
+    ],
+    note: "Proyecto independiente: Kick y Google no participan ni lo patrocinan.",
+    order: "https://tienda.erickjaime.workers.dev/personalizado?que=intro"
   },
 
   projects: [
@@ -579,6 +617,8 @@ window.PORTFOLIO = {
         { name: "Codex", use: "Creación de páginas web y automatización de la producción de videos.", logos: ["codex"] },
         { name: "Google Gemini", use: "Investigación y apoyo creativo.", logos: ["gemini"] },
         { name: "Google Antigravity", use: "Desarrollo asistido por IA.", logos: ["antigravity"] },
+        { name: "Google Flow", use: "Imágenes y escenas de video con IA.", logos: ["google-flow.png"] },
+        { name: "Google Flow Music", use: "Música independiente creada con IA.", logos: ["google-music.png"] },
         { name: "ElevenLabs", use: "Voces generadas con IA.", logos: ["elevenlabs"] }
       ]
     },
@@ -617,6 +657,7 @@ window.PORTFOLIO = {
     items: [
       { href: "#tienda", title: "Mi tienda de servicios", desc: "Todo lo que vendo, con ejemplos y precios.", img: "assets/img/logo.svg", theme: "store" },
       { href: "#publicidad", title: "Reels y anuncios publicitarios", desc: "Videos que venden tu producto o servicio.", img: "assets/img/elige-reels.webp", theme: "reels" },
+      { href: "#animacion-ia", title: "Animación audiovisual con IA", desc: "Intros y escenas de cine creadas con tu idea.", img: "assets/ia/escena-1-sm.webp", theme: "ai" },
       { href: "#web", title: "Páginas web para negocios", desc: "Cartas QR, catálogos e invitaciones. Pruébalas.", img: "assets/img/elige-web.webp", theme: "web" },
       { href: "#disenos", title: "Diseños, polos y etiquetas", desc: "Flyers, imprenta, ropa y empaques.", img: "assets/disenos/flyer-servicios-ia-sm.webp", theme: "design" },
       { href: "#proyectos", title: "Mis canales y contenido audiovisual", desc: "3 canales propios y más de 130 videos.", logos: ["assets/logos/fullshowtv.webp", "assets/logos/mangaverse.webp", "assets/logos/fandomiatv.webp"], theme: "channels" },
@@ -627,6 +668,7 @@ window.PORTFOLIO = {
   nav: [
     { label: "Tienda", href: "#tienda" },
     { label: "Proyectos", href: "#proyectos" },
+    { label: "Video IA", href: "#animacion-ia" },
     { label: "Diseños y webs", href: "#disenos" },
     { label: "Lives", href: "#lives" },
     { label: "Publicidad", href: "#publicidad" },
