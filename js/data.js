@@ -93,12 +93,12 @@ window.PORTFOLIO = {
       kicker: "Videos largos · Cultura geek · Español latino",
       tagline: "Cómics, manga, cine, series y estrenos contados de principio a fin.",
       about:
-        "Canal de videos largos en formato horizontal (de 10 a 40 minutos) sobre cultura geek y pop: historias completas de cómics, manga, películas, series y estrenos. El primer video cuenta DCeased completo en 21 minutos, dividido en capítulos. Aquí se muestra la introducción como muestra del formato.",
+        "Canal de videos largos en formato horizontal (de 10 a 40 minutos) sobre cultura geek y pop: historias completas de cómics, manga, películas, series y estrenos. Este cuenta la miniserie completa de Deadpool contra todo Marvel en 16 minutos y medio, dividida en capítulos.",
       audience:
         "Público hispanohablante que quiere conocer una historia completa en un solo video, con ritmo de documental, desde la computadora o el televisor.",
       role: [
         "Creación del canal desde cero: nombre, logo, banner, marca de agua y descripción.",
-        "Investigación y guion de 20 minutos dividido en capítulos.",
+        "Investigación y guion completo, dividido en capítulos.",
         "Narración con voz generada por IA y revisión de pronunciación.",
         "Montaje horizontal 1920×1080 con las viñetas a pantalla completa.",
         "Música con atenuación automática bajo la voz y mezcla a −14 LUFS.",
@@ -111,11 +111,11 @@ window.PORTFOLIO = {
       },
       videos: [
         {
-          title: "DCeased: la historia completa (introducción)",
-          desc: "Muestra horizontal del video de 21 minutos: el día que una pantalla convirtió al mundo de DC en monstruos.",
-          src: "assets/video/fandomia-dceased.mp4",
-          poster: "assets/posters/fandomia-dceased.webp",
-          duration: "0:49 · 16:9",
+          title: "Deadpool contra TODO Marvel: historia completa y final explicado",
+          desc: "Deadpool descubre algo sobre su mundo y decide enfrentarse a todo Marvel. Empieza con la introducción; el video completo se reproduce aquí mismo.",
+          youtube: "4e1d32IFXgU",
+          poster: "assets/posters/fandomia-deadpool.webp",
+          duration: "16:35 · 16:9",
           format: "h"
         }
       ]

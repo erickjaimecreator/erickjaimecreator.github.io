@@ -43,12 +43,13 @@
     return (
       '<figure class="clip' + (v.format === "h" ? " clip-h" : "") + '">' +
         '<div class="clip-frame">' +
+          (v.youtube ? '<button type="button" class="yt" data-yt="' + esc(v.youtube) + '" data-yt-t="' + esc(v.title) + '" aria-label="' + esc("Reproducir: " + v.title) + '"><img src="' + esc(v.poster) + '" alt="" width="1280" height="720" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button>' :
           '<video controls playsinline preload="none" ' + (v.format === "h" ? 'width="1280" height="720" ' : 'width="720" height="1280" ') +
             'data-poster="' + esc(v.poster) + '" ' +
             'aria-label="' + esc("Video: " + v.title) + '">' +
             '<source src="' + esc(v.src) + '" type="video/mp4">' +
             'Tu navegador no puede reproducir este video. <a href="' + esc(v.src) + '">Abrir el archivo</a>.' +
-          "</video>" +
+          "</video>") +
         "</div>" +
         '<figcaption class="clip-cap">' +
           '<span class="clip-meta">' + esc(v.duration) + (v.lang === "en" ? " · en inglés" : "") + "</span>" +
@@ -508,6 +509,14 @@
     if (e.target.tagName !== "VIDEO") return;
     videos.forEach(function (v) { if (v !== e.target && !v.paused) v.pause(); });
   }, true);
+
+  // Videos de YouTube: se cargan solo cuando la persona toca reproducir.
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-yt]"); if (!b) return;
+    videos.forEach(function (v) { if (!v.paused) v.pause(); });
+    var f = document.createElement("iframe"); f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0&playsinline=1&hl=es"; f.title = b.dataset.ytT;
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin"; b.replaceWith(f); f.focus();
+  });
 
   // Carrusel de animaciones con IA: cada una se reproduce sola y al terminar sigue la próxima.
   var carru = document.getElementById("carru");

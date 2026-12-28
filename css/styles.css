@@ -229,6 +229,13 @@ section[id], article[id], nav[id] { scroll-margin-top: calc(var(--header-h) + 8p
 .p-clips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 28px); align-content: start; }
 .clip { margin: 0; min-width: 0; }
 .clip-frame { position: relative; aspect-ratio: 9 / 16; background: #000; overflow: hidden; }
+.clip-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.yt { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: #000; cursor: pointer; }
+.yt img { width: 100%; height: 100%; object-fit: cover; }
+.yt span { position: absolute; inset: 0; margin: auto; display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; background: rgba(10, 8, 16, .82); color: #fff; border: 2px solid rgba(255, 255, 255, .8); transition: transform .18s; }
+.yt svg { width: 38px; height: 38px; }
+.yt:hover span { transform: scale(1.08); }
+.yt:focus-visible { outline: 3px solid var(--focus); outline-offset: -5px; }
 .clip-frame video { width: 100%; height: 100%; object-fit: contain; background: #000; }
 .clip-cap { padding-top: 14px; }
 .clip-meta { display: inline-block; font-family: var(--font-mono); font-size: .76rem; letter-spacing: .06em; color: var(--muted); margin-bottom: 6px; }
